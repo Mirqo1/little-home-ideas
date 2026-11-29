@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-11-29",
+  "assets": [
+    {
+      "path": "/assets/articles/holiday-cactus-bud-drop-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 99022,
+      "sha256": "de083937c4371e3661a5252d162571301fcc8d4804a5aec3bc6b47871b0ee67a",
+      "sourceSha256": "86664d325ff529c4ee35f1283d2a96cd2bb2c1a32f47b04a97cd2ea6e91bafda"
+    },
+    {
+      "path": "/assets/articles/holiday-cactus-bud-drop-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 35478,
+      "sha256": "75a2bed8ef4683c6d76eeea2af333ab9fb9ac2fe31d8d60f40d57f71f86b5f82",
+      "sourceSha256": "86664d325ff529c4ee35f1283d2a96cd2bb2c1a32f47b04a97cd2ea6e91bafda"
+    },
+    {
+      "path": "/assets/articles/holiday-cactus-bud-drop-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 87932,
+      "sha256": "85e99171b00434684a90bdfc997273c97c926f2a859f1d8f187a60521475e190",
+      "sourceSha256": "5b8ef0217b82f7c045efb447c7956782259381b7edc44ab9792c6219920ef408"
+    },
+    {
+      "path": "/assets/social/holiday-cactus-bud-drop-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 142646,
+      "sha256": "3e138addcd614870a10d75e65fde0a4bf8854761d69646cf5fc521b9e823900f",
+      "sourceSha256": "86664d325ff529c4ee35f1283d2a96cd2bb2c1a32f47b04a97cd2ea6e91bafda"
+    },
+    {
+      "path": "/assets/social/holiday-cactus-bud-drop-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 188600,
+      "sha256": "90635120c8e88eb182743fef07df42a7331558db63431f7ca6d096f06022e491",
+      "sourceSha256": "5b8ef0217b82f7c045efb447c7956782259381b7edc44ab9792c6219920ef408"
+    }
+  ]
+}
