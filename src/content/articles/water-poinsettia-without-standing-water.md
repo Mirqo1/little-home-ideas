@@ -10,6 +10,7 @@ imageWidth: 1200
 imageHeight: 800
 imageCaption: ""
 imageProvenance: "generated"
+updated: "2026-11-29"
 reviewed: true
 draft: false
 sources:
@@ -70,3 +71,5 @@ Keep the note near your plant-care supplies. If the plant develops persistent wi
 The Botanic Garden recommends bright light away from direct sun, drafts, cold window contact, and heat registers. Choose a suitable stable location where you can reach the soil and remove the pot. Our [indoor plant light guide](/articles/check-window-light-before-buying-houseplants/) helps you record conditions at the plant's actual position. [Botanic Garden location guidance](https://www.usbg.gov/poinsettia-care)
 
 Keep the watering method specific to the plant and container. A [paperwhite bulb bowl](/articles/grow-paperwhites-in-pebbles-indoors/) uses a different setup and waterline, so give it a separate care record. For your poinsettia, finish each watering by checking that excess water has somewhere to go and that the display container is empty.
+
+If your holiday plant is a cactus with developing buds, compare light and drafts before moving it for display. [Holiday cactus placement guide](/articles/holiday-cactus-bud-drop/)
