@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Fifty-four guides are published as of November 29, 2026, including the holiday cactus placement guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Fifty-five guides are published as of November 30, 2026, including the pot lid rack guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -164,3 +164,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - November 28, 2026 (Europe/Bratislava): “Sew Cloth Napkins From the Fabric You Already Have” — `/articles/sew-cloth-napkins-fabric-remnant/`. DIY-home cluster. Prepared remnant dimensions, quarter-inch double-fold hems, original two-versus-four cut comparison and first-sample care check before a batch. Two original ImageGen illustrations, including a portrait used for Pinterest. Review: `cloth-napkin-cut-plan-editorial-review-2026-11-28.md`. Next rotation: small-spaces or garden-patio; avoid another sewing, table textile or filter-care topic.
 
 - November 29, 2026 (Europe/Bratislava): “Where to Keep a Holiday Cactus With Buds” — `/articles/holiday-cactus-bud-drop/`. Garden-patio cluster. Two-location comparison for a plant with buds, extension guidance, and two original illustrations. Next rotation: small-spaces or renter-friendly.
+
+- November 30, 2026 (Europe/Bratislava): “Will a Pot Lid Rack Fit Your Kitchen Drawer?” — `/articles/pot-lid-drawer-clearance/`. Small-spaces cluster. Loaded clearance, knob spacing, split layout, two original illustrations. Next rotation: renter-friendly or practical-solutions.

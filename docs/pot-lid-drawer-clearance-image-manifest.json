@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-11-30",
+  "assets": [
+    {
+      "path": "/assets/articles/pot-lid-drawer-clearance-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 107006,
+      "sha256": "c665cf0ba1b3a8b81a52533b324d91a913e402ba4e7a227c2f92e5dc8f7d5707",
+      "sourceSha256": "f320a77a6442398053de623a3b205c4224fe66beba411ff4a9d48cfad9efe536"
+    },
+    {
+      "path": "/assets/articles/pot-lid-drawer-clearance-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 33072,
+      "sha256": "7a35a92f4d4f54f872aba6e4b5f932a8b21a51c6945d043b700cdc4ec5e1ab79",
+      "sourceSha256": "f320a77a6442398053de623a3b205c4224fe66beba411ff4a9d48cfad9efe536"
+    },
+    {
+      "path": "/assets/articles/pot-lid-drawer-clearance-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 95906,
+      "sha256": "c9f6532ebf197790dfc98f9573ee45256e5ca4d628b2db8fdc75a5983b0d3bd1",
+      "sourceSha256": "3b68f4591e91eaa31488d5485828f3bbe3ca65997f856c53a1ece309ef7b75fd"
+    },
+    {
+      "path": "/assets/social/pot-lid-drawer-clearance-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 153656,
+      "sha256": "86996d6bc33783baf8e838d3a41dd3c123a00b3484ba23f70ff974b660880f2e",
+      "sourceSha256": "f320a77a6442398053de623a3b205c4224fe66beba411ff4a9d48cfad9efe536"
+    },
+    {
+      "path": "/assets/social/pot-lid-drawer-clearance-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 211165,
+      "sha256": "63f3d00716d259e3408f1ebce43336b1820d23c111a92b95f411ff4cdf80cebf",
+      "sourceSha256": "3b68f4591e91eaa31488d5485828f3bbe3ca65997f856c53a1ece309ef7b75fd"
+    }
+  ]
+}
