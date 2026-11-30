@@ -64,3 +64,5 @@ If the drawer holds food containers, [match the intended lids and count complete
 If gift-wrapping tools keep landing in the kitchen drawer, [build a kit that packs away after each wrapping session](/articles/pack-away-gift-wrapping-kit/). Keep its scissors, tape, and tags together in their own assigned storage spot.
 
 If tools have a home but washed dishes still occupy your preparation space, [plan a drying spot around your normal dish load](/articles/dry-dishes-small-kitchen-counter/). Check drainage and the put-away step before changing the rack.
+
+For a deep cookware drawer, check [pot lid rack clearance](/articles/pot-lid-drawer-clearance/) before assigning upright storage.
