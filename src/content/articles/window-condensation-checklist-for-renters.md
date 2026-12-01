@@ -58,3 +58,5 @@ Avoid claiming that a failed seal, poor insulation, or tenant activity is defini
 An observation log cannot determine hidden moisture damage, legal responsibility, or a medical risk. Do not use a generic humidity target to dismiss visible water, and do not use a dehumidifier to conceal an unresolved leak. The practical goal is to reduce avoidable moisture while getting the underlying problem assessed.
 
 For another place where moisture can be missed, see our [under-sink cabinet checklist](/articles/under-sink-storage-around-pipes/). Keep storage removable and inspection areas visible. Browse [practical home solutions](/practical-solutions/) for more measured, step-by-step home guidance.
+
+If moisture lingers after a shower, log what the fan and timer do before contacting maintenance. [Bathroom exhaust fan check for renters](/articles/check-bathroom-fan-rental/)
