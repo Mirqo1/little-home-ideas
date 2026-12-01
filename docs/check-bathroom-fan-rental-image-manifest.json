@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-01",
+  "assets": [
+    {
+      "path": "/assets/articles/check-bathroom-fan-rental-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 54004,
+      "sha256": "2b37b7bb1d49dba5d30df91fa6c32a882cf17dc89904bab4be1e86bcb3ebd778",
+      "sourceSha256": "7bfc2be840652e3de733671a02d76ee5eb8abf198fd4efa9e47dc8cf6a17e7c0"
+    },
+    {
+      "path": "/assets/articles/check-bathroom-fan-rental-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 16904,
+      "sha256": "f54f776c84a60f3999718bee3f6486b69b0672d99a3018901df708c1bab29ce5",
+      "sourceSha256": "7bfc2be840652e3de733671a02d76ee5eb8abf198fd4efa9e47dc8cf6a17e7c0"
+    },
+    {
+      "path": "/assets/articles/check-bathroom-fan-rental-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 28532,
+      "sha256": "f918d3e3fc2f5d2619e99b6e7771c64b92f995ea3a413fa666d9773367aef602",
+      "sourceSha256": "b620d4be4c101e5d954e3ee12e958b68e825415625e0fce2cb45e1f865c223e7"
+    },
+    {
+      "path": "/assets/social/check-bathroom-fan-rental-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 97900,
+      "sha256": "95b39694b5bea2c694511b5e29adf62f08579f29a5c22bb3865ef1527f6dcd99",
+      "sourceSha256": "7bfc2be840652e3de733671a02d76ee5eb8abf198fd4efa9e47dc8cf6a17e7c0"
+    },
+    {
+      "path": "/assets/social/check-bathroom-fan-rental-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 104386,
+      "sha256": "b70715a35c93ca13d7b957b994fc7093adc67e667d3078b43c1c213f0919e0e6",
+      "sourceSha256": "b620d4be4c101e5d954e3ee12e958b68e825415625e0fce2cb45e1f865c223e7"
+    }
+  ]
+}
