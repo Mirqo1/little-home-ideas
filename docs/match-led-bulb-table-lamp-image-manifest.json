@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-02",
+  "assets": [
+    {
+      "path": "/assets/articles/match-led-bulb-table-lamp-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 157072,
+      "sha256": "7c17e9e30dcc752566edb1442968270fcc9c411cc282facc544a49bffd0a95ef",
+      "sourceSha256": "8b9e4f2599ab92208183d902baf3d9d2b37be0ac645b987fc27fba3554a4b34e"
+    },
+    {
+      "path": "/assets/articles/match-led-bulb-table-lamp-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 43518,
+      "sha256": "d07f195d969b6a8c4bce3648c29e0a74684eb247a76a3a0b77aab4cc25597ae4",
+      "sourceSha256": "8b9e4f2599ab92208183d902baf3d9d2b37be0ac645b987fc27fba3554a4b34e"
+    },
+    {
+      "path": "/assets/articles/match-led-bulb-table-lamp-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 64552,
+      "sha256": "64440e007cee8a4ad19fc6c0201e575e15f41a2264e61ce977dcd4c3b82eb845",
+      "sourceSha256": "a083dd9e1814dd03c213999ef8707040802102500bc128dbe827ce15b84df00c"
+    },
+    {
+      "path": "/assets/social/match-led-bulb-table-lamp-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 189974,
+      "sha256": "7d55ebef6245e4c3601426911ccfaaed1c8b3bf306b47ea8efa5d1e9ccddb896",
+      "sourceSha256": "8b9e4f2599ab92208183d902baf3d9d2b37be0ac645b987fc27fba3554a4b34e"
+    },
+    {
+      "path": "/assets/social/match-led-bulb-table-lamp-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 156167,
+      "sha256": "ed5068aaf490c7b971bd5654c62233a6061f0671194403e9357cc063e6b7a170",
+      "sourceSha256": "a083dd9e1814dd03c213999ef8707040802102500bc128dbe827ce15b84df00c"
+    }
+  ]
+}
