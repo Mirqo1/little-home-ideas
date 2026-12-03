@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Fifty-seven guides are published as of December 2, 2026, including the table lamp LED bulb guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Fifty-eight guides are published as of December 3, 2026, including the winter rosemary guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -170,3 +170,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 1, 2026 (Europe/Bratislava): “How to Check a Bathroom Exhaust Fan in a Rental” — `/articles/check-bathroom-fan-rental/`. Renter-friendly cluster. Qualitative airflow observation, timed shower log and maintenance message. Two original illustrations. Next rotation: practical-solutions or DIY-home.
 
 - December 2, 2026 (Europe/Bratislava): “How to Match an LED Bulb to Your Table Lamp” — `/articles/match-led-bulb-table-lamp/`. Practical-solutions cluster. Fixture and bulb compatibility, light appearance and lumen worksheet, two original illustrations. Next rotation: DIY-home or garden-patio.
+
+- December 3, 2026 (Europe/Bratislava): “Find a Winter Window for Potted Rosemary” — `/articles/winter-rosemary-window/`. Garden-patio cluster. Direct winter light comparison, drainage and watering observations, and two original illustrations. Next rotation: DIY-home or small-spaces.

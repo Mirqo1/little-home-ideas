@@ -74,3 +74,5 @@ Imagine a renter with the three pots in the worksheet. The large one can fit bes
 The small pot holds the same identified perennial. Its previous place catches wind, and the available patio corner cannot take another pot without crowding the route. The shed is a candidate, so the renter checks temperatures at the proposed spot instead of assuming that every unheated structure behaves the same way. The untagged third plant stays on the question list, with identification ahead of any decision about dormant storage.
 
 The example is a planning exercise; none of the plants has a predicted spring outcome. If furniture and cushions also need to move, use the separate [small patio winter storage guide](/articles/small-patio-winter-storage-plan/) to make sure those pieces do not displace the plant checks or block the patio.
+
+For a rosemary pot you plan to keep growing indoors, compare direct light and watering access at two candidate spots. [Winter window for potted rosemary](/articles/winter-rosemary-window/)
