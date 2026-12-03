@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-03",
+  "assets": [
+    {
+      "path": "/assets/articles/winter-rosemary-window-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 115704,
+      "sha256": "c19e28a4062e18208c28edd39cd2ce45bf4d13969d0d947f4f6a2d3ac24ae6b1",
+      "sourceSha256": "b6dbfba33ba1eaf0c27c5ea539ca097332d1291d52c17b91ea75a389efaf1933"
+    },
+    {
+      "path": "/assets/articles/winter-rosemary-window-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 38172,
+      "sha256": "88ba41c5ab2ee1dde357240371d6bf2033818924413d249d9ca7671bcb617a25",
+      "sourceSha256": "b6dbfba33ba1eaf0c27c5ea539ca097332d1291d52c17b91ea75a389efaf1933"
+    },
+    {
+      "path": "/assets/articles/winter-rosemary-window-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 164456,
+      "sha256": "a5099c85df875909878e8bd0ba22320a4f45eea008fcae7eacb3135146d0ace3",
+      "sourceSha256": "da6a3bb0f1d5c8bc63253c7f094364a81fd5e03c7396ccf3f9a1fb57a9b6fbb7"
+    },
+    {
+      "path": "/assets/social/winter-rosemary-window-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 154772,
+      "sha256": "38835a9b6caf776977bc06f81b1542de2746e6346b4c428828717ea510dc4d93",
+      "sourceSha256": "b6dbfba33ba1eaf0c27c5ea539ca097332d1291d52c17b91ea75a389efaf1933"
+    },
+    {
+      "path": "/assets/social/winter-rosemary-window-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 295455,
+      "sha256": "02251a52fe3292c3b5b5b41c03193e29ab1be93fb2cae7994aca65b4b15eaede",
+      "sourceSha256": "da6a3bb0f1d5c8bc63253c7f094364a81fd5e03c7396ccf3f9a1fb57a9b6fbb7"
+    }
+  ]
+}
