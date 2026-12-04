@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Fifty-eight guides are published as of December 3, 2026, including the winter rosemary guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Fifty-nine guides are published as of December 4, 2026, including the dining chair felt pad guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -172,3 +172,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 2, 2026 (Europe/Bratislava): “How to Match an LED Bulb to Your Table Lamp” — `/articles/match-led-bulb-table-lamp/`. Practical-solutions cluster. Fixture and bulb compatibility, light appearance and lumen worksheet, two original illustrations. Next rotation: DIY-home or garden-patio.
 
 - December 3, 2026 (Europe/Bratislava): “Find a Winter Window for Potted Rosemary” — `/articles/winter-rosemary-window/`. Garden-patio cluster. Direct winter light comparison, drainage and watering observations, and two original illustrations. Next rotation: DIY-home or small-spaces.
+
+- December 4, 2026 (Europe/Bratislava): “How to Fit Felt Pads to Dining Chair Feet” — `/articles/fit-felt-pads-dining-chairs/`. DIY-home cluster. Measured foot contact area and one-chair trial. Two original illustrations. Next rotation: small-spaces or renter-friendly.
