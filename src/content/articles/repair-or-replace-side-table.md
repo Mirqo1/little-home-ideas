@@ -116,3 +116,5 @@ Suppose they then decide the current wear is acceptable and the inspected table 
 If replacing, confirm the old piece's destination before delivery day. Ask a donation organization whether it accepts the actual item and condition; do not leave it at a collection point without agreement. A recall or safety concern needs the appropriate official instructions, not a giveaway listing. For disposal or recycling, check the local provider's accepted materials, booking process, and fees. Do not assume a mixed-material table belongs in curbside recycling.
 
 Finish the worksheet with one decision and one next action: request a complete repair scope, choose a verified replacement, or pause an optional cosmetic change. Keep the reason with the supporting details. That makes the decision easier to revisit when the next quote arrives, without starting the comparison all over again.
+
+For stable dining chairs on wood floors, check the contact area of each foot before choosing a protector. [How to fit dining chair felt pads](/articles/fit-felt-pads-dining-chairs/)

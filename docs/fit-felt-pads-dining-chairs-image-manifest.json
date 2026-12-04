@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-04",
+  "assets": [
+    {
+      "path": "/assets/articles/fit-felt-pads-dining-chairs-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 129108,
+      "sha256": "b8b3adc1f4e1093c65f8d1e9078569d1314bf25fb4500de83575a5b4d86318b6",
+      "sourceSha256": "624eb95be98e2f09f2960639f3296fdb1d1cdb274f798481288948298dcfd4e5"
+    },
+    {
+      "path": "/assets/articles/fit-felt-pads-dining-chairs-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 40224,
+      "sha256": "83341ea1af5796f80b42eb9d4ba2111b39ef243afc7c4edeadbe5a801a6d49d7",
+      "sourceSha256": "624eb95be98e2f09f2960639f3296fdb1d1cdb274f798481288948298dcfd4e5"
+    },
+    {
+      "path": "/assets/articles/fit-felt-pads-dining-chairs-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 104516,
+      "sha256": "74752a6ed513ba14ff190f8df957e0d61b2b9ca80cdba28eaf7353444b79d1b9",
+      "sourceSha256": "d7b5aa21f44501099d04dc5b22174cbd38768cab18053c917990fae3053a2d11"
+    },
+    {
+      "path": "/assets/social/fit-felt-pads-dining-chairs-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 173287,
+      "sha256": "168bcd9a428caa8c1068b6e326f3b09983cf6d03cb571675627fd6b3201a6f23",
+      "sourceSha256": "624eb95be98e2f09f2960639f3296fdb1d1cdb274f798481288948298dcfd4e5"
+    },
+    {
+      "path": "/assets/social/fit-felt-pads-dining-chairs-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 212411,
+      "sha256": "9c94c1b941e5cf8d6bf98aa8f267ebc7cb528a3d83f5bce2dc50cb2bbd82d4fa",
+      "sourceSha256": "d7b5aa21f44501099d04dc5b22174cbd38768cab18053c917990fae3053a2d11"
+    }
+  ]
+}
