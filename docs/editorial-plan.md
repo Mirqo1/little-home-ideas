@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Fifty-nine guides are published as of December 4, 2026, including the dining chair felt pad guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Sixty guides are published as of December 5, 2026, including the under-bed storage guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -174,3 +174,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 3, 2026 (Europe/Bratislava): “Find a Winter Window for Potted Rosemary” — `/articles/winter-rosemary-window/`. Garden-patio cluster. Direct winter light comparison, drainage and watering observations, and two original illustrations. Next rotation: DIY-home or small-spaces.
 
 - December 4, 2026 (Europe/Bratislava): “How to Fit Felt Pads to Dining Chair Feet” — `/articles/fit-felt-pads-dining-chairs/`. DIY-home cluster. Measured foot contact area and one-chair trial. Two original illustrations. Next rotation: small-spaces or renter-friendly.
+
+- December 5, 2026 (Europe/Bratislava): “Measure the Pullout Space Before Buying Under-Bed Storage” — `/articles/measure-under-bed-storage/`. Small-spaces cluster. Clearance, handle orientation, pullout comparison and two original illustrations. Next rotation: renter-friendly or practical-solutions.
