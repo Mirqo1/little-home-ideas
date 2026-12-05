@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-05",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-under-bed-storage-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 137486,
+      "sha256": "16f50a837bdb759f6e06d6568e4146f95fee511e3bccf383a1ac0d3e56465fec",
+      "sourceSha256": "6ea88ceb51dab4426e5ea7e854920aa4d3f4752eadb0e065a2778abd5ba814a6"
+    },
+    {
+      "path": "/assets/articles/measure-under-bed-storage-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 37998,
+      "sha256": "f678dca0e833983ca7d774a4c1427f601abc1531ca9363b7b56cf4dfd21a9455",
+      "sourceSha256": "6ea88ceb51dab4426e5ea7e854920aa4d3f4752eadb0e065a2778abd5ba814a6"
+    },
+    {
+      "path": "/assets/articles/measure-under-bed-storage-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 156554,
+      "sha256": "4d8284dc4926ad7f34e549cc921a834527f261007c1dfe0c54bb2022cb1e0596",
+      "sourceSha256": "b3127e295a20dbe9798d2cdbd6d4114e8fe3b7948ea23bd9a5d55a623420ddfc"
+    },
+    {
+      "path": "/assets/social/measure-under-bed-storage-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 169797,
+      "sha256": "cba2bad985d1609cb9e9963f95d35044274bda6de36eb3f626ce35419199cc1b",
+      "sourceSha256": "6ea88ceb51dab4426e5ea7e854920aa4d3f4752eadb0e065a2778abd5ba814a6"
+    },
+    {
+      "path": "/assets/social/measure-under-bed-storage-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 274852,
+      "sha256": "e09b8bc62579a1bde5e334ea7b6a92e3f49ed29bf41e4c94bbcd0a4325a36510",
+      "sourceSha256": "b3127e295a20dbe9798d2cdbd6d4114e8fe3b7948ea23bd9a5d55a623420ddfc"
+    }
+  ]
+}

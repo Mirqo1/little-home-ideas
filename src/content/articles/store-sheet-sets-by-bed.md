@@ -85,3 +85,5 @@ Set your spare quantity around your actual laundry access, change routine, and g
 When the laundry is ready, rebuild the bed's bundle and return it to the marked section. Ask someone else to find the correct change using the shelf card. If they need you to explain which white stack is which, make the bed assignment clearer.
 
 Keep decorative textiles separate from this everyday supply. For covers that belong to existing cushions, our [throw pillow cover guide](/articles/refresh-throw-pillow-covers-existing-inserts/) uses a separate size-and-care record. The sheet shelf has a narrower job: make the next bed change easy to identify and easy to put away.
+
+If spare sets will live under the bed, check that the packed case can clear the frame and slide far enough out to open. [Under-bed storage measurement guide](/articles/measure-under-bed-storage/)
