@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-06",
+  "assets": [
+    {
+      "path": "/assets/articles/check-fridge-door-closure-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 72710,
+      "sha256": "b6163c0971a451dac93451b83c3e279ade812b7454344da690daa1229f3bc882",
+      "sourceSha256": "26941ff6d43aaa8f253e5c9a1d6172498d84d1c692d8c59066a943af10e7dbb8"
+    },
+    {
+      "path": "/assets/articles/check-fridge-door-closure-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 23524,
+      "sha256": "8ef22bdddcdeba4b2fc94f5c9dea4a79ef7839b5f78b67ade097c4102135daba",
+      "sourceSha256": "26941ff6d43aaa8f253e5c9a1d6172498d84d1c692d8c59066a943af10e7dbb8"
+    },
+    {
+      "path": "/assets/articles/check-fridge-door-closure-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 17828,
+      "sha256": "3f6c8e9e3ef4fb530d55787884505ec9c1fc7a555319e2df7600b66791463bcb",
+      "sourceSha256": "27206e87d16ddd0c4350145fc57207af686d3fcaff632c4f65d5e11c433e1e17"
+    },
+    {
+      "path": "/assets/social/check-fridge-door-closure-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 115087,
+      "sha256": "ea46d600e5f97b4f30a00cd78f5453158324991fc9acf8036e4fa27ae7c35485",
+      "sourceSha256": "26941ff6d43aaa8f253e5c9a1d6172498d84d1c692d8c59066a943af10e7dbb8"
+    },
+    {
+      "path": "/assets/social/check-fridge-door-closure-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 73355,
+      "sha256": "d84f9d83da80b403b1f4576e748d930012d3d13c9bc7677c9d0d8e32a7d154ce",
+      "sourceSha256": "27206e87d16ddd0c4350145fc57207af686d3fcaff632c4f65d5e11c433e1e17"
+    }
+  ]
+}

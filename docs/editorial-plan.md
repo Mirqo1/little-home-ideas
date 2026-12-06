@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Sixty guides are published as of December 5, 2026, including the under-bed storage guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Sixty-one guides are published as of December 6, 2026, including the refrigerator door closure guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -176,3 +176,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 4, 2026 (Europe/Bratislava): “How to Fit Felt Pads to Dining Chair Feet” — `/articles/fit-felt-pads-dining-chairs/`. DIY-home cluster. Measured foot contact area and one-chair trial. Two original illustrations. Next rotation: small-spaces or renter-friendly.
 
 - December 5, 2026 (Europe/Bratislava): “Measure the Pullout Space Before Buying Under-Bed Storage” — `/articles/measure-under-bed-storage/`. Small-spaces cluster. Clearance, handle orientation, pullout comparison and two original illustrations. Next rotation: renter-friendly or practical-solutions.
+
+- December 6, 2026 (Europe/Bratislava): “What to Check When a Refrigerator Door Won’t Close” — `/articles/check-fridge-door-closure/`. Practical-solutions cluster. Package collisions, gasket observations and service worksheet. Two original illustrations. Next rotation: renter-friendly or garden-patio.
