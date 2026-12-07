@@ -68,3 +68,5 @@ Suppose you have a clear bowl about 7 inches across at the pebble surface and ab
 | First flowers | Opening date and whether stems stay upright | Elapsed days and what you would change next time |
 
 After the first bowl, compare your timing with the published estimate. If you want flowers over a longer stretch, start another suitable batch later and keep a separate record for each. For plants you plan to keep outdoors through winter, use the [potted perennial winter guide](/articles/overwinter-potted-perennials-small-patio/) to make a separate plan for their conditions.
+
+For a bare amaryllis bulb intended for potting mix, use the [amaryllis pot fit guide](/articles/pot-bare-amaryllis-bulb/) to measure the container and set the planting depth.

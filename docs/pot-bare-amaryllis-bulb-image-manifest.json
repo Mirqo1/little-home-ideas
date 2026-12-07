@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-07",
+  "assets": [
+    {
+      "path": "/assets/articles/pot-bare-amaryllis-bulb-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 154552,
+      "sha256": "a543fd9c8cae63eebdcca8e1e77b179183ac5060ceb05e0470b2582b4d9b8dea",
+      "sourceSha256": "de346cf6e7d2eed8fb39cc0216a3682e15644a23a7063829a196764b02a847b0"
+    },
+    {
+      "path": "/assets/articles/pot-bare-amaryllis-bulb-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 53028,
+      "sha256": "68e5c7edfe249a4704087938651171d380870159fc18de3f3465b81cf09a3bfe",
+      "sourceSha256": "de346cf6e7d2eed8fb39cc0216a3682e15644a23a7063829a196764b02a847b0"
+    },
+    {
+      "path": "/assets/articles/pot-bare-amaryllis-bulb-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 140900,
+      "sha256": "00af69760f17d0e08df4ea342e6411e48ea3a230c1d109ad138ff2265e92b748",
+      "sourceSha256": "4c12d7b6ee65f30fe4e488d09d6b121f3b3c77efa8a7f243a556d0f06c50d75d"
+    },
+    {
+      "path": "/assets/social/pot-bare-amaryllis-bulb-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 195931,
+      "sha256": "fd5163d754f4fd0ed98fbc9562d790f12cc12e4961ec608646cf4a7259471c69",
+      "sourceSha256": "de346cf6e7d2eed8fb39cc0216a3682e15644a23a7063829a196764b02a847b0"
+    },
+    {
+      "path": "/assets/social/pot-bare-amaryllis-bulb-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 261495,
+      "sha256": "53d1508c3d573afec9397b65928fa91decb5cc6e8da29633b533307b3231d6de",
+      "sourceSha256": "4c12d7b6ee65f30fe4e488d09d6b121f3b3c77efa8a7f243a556d0f06c50d75d"
+    }
+  ]
+}
