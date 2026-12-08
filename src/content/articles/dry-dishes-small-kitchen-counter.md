@@ -76,3 +76,5 @@ Another household may choose a suitable clean-towel drying method for an item it
 Put dry dishes away and clean the rack and tray using their own care directions. ACI includes rinsing and wiping the dish drainer in its cleanup routine. Joseph Joseph's cited steel model specifies hand washing and drying, with restrictions on abrasive cloths and strong chemical cleaners. Check your exact model before choosing a cleaning method. [ACI cleanup guidance](https://www.cleaninginstitute.org/cleaning-tips/dishes/washing-dishes-hand) and [manufacturer care directions](https://us.josephjoseph.com/products/extend-steel-dishrack-stone)
 
 If you intend to store the rack between sessions, check that it is clean, dry, and easy to retrieve. Finish by leaving the sink usable and restoring the preparation space. Repeat the trial after a larger meal to see which stage needs adjusting while the details are fresh.
+
+If your everyday dish towel has a worn spot, see [how to patch a cotton kitchen towel](/articles/patch-worn-cotton-kitchen-towel/) before replacing it.
