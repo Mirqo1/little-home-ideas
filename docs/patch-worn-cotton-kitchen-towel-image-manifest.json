@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-08",
+  "assets": [
+    {
+      "path": "/assets/articles/patch-worn-cotton-kitchen-towel-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 269618,
+      "sha256": "c01fde798f941ca6c508590098b8c18b82cd1c4e4accc15cf9a27deb438756a1",
+      "sourceSha256": "9e37b8ce2db99affb607ba1a75d1b53e21e2c169cd4c482cd9d13269c914aa67"
+    },
+    {
+      "path": "/assets/articles/patch-worn-cotton-kitchen-towel-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 76776,
+      "sha256": "0e40a8198909aa1c8bd53f4f9c9a22d0f35923e1275d3979334453a52b7d3351",
+      "sourceSha256": "9e37b8ce2db99affb607ba1a75d1b53e21e2c169cd4c482cd9d13269c914aa67"
+    },
+    {
+      "path": "/assets/articles/patch-worn-cotton-kitchen-towel-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 245344,
+      "sha256": "9c494c4f97ae71b63a7e8c2930b53713c15b1df6d422f91e495f140f3c79fe5c",
+      "sourceSha256": "b7fd1fd75d03ad47db721dfe99f5035a92ed81fd51c59822f91e289fef72ec99"
+    },
+    {
+      "path": "/assets/social/patch-worn-cotton-kitchen-towel-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 278146,
+      "sha256": "b02559b612aae4e51a1a9ecfda6c048eda67f1ca4f7a784b0f87b3ede5ddedae",
+      "sourceSha256": "9e37b8ce2db99affb607ba1a75d1b53e21e2c169cd4c482cd9d13269c914aa67"
+    },
+    {
+      "path": "/assets/social/patch-worn-cotton-kitchen-towel-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 372663,
+      "sha256": "8b7547f59276aea01668517c6c63b45058935cf1d56709a0b5f4c6d0f44c2b0f",
+      "sourceSha256": "b7fd1fd75d03ad47db721dfe99f5035a92ed81fd51c59822f91e289fef72ec99"
+    }
+  ]
+}
