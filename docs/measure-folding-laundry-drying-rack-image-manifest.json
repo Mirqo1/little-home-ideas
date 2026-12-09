@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-09",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-folding-laundry-drying-rack-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 103190,
+      "sha256": "712a0c4a8058acfeff5e683ee3521cde39ea35c822b6cc82f39d04b41ffccd97",
+      "sourceSha256": "6c1dc67af2789eca3f77e1f04917f8111d63f6b39544c3bb5a1b896f8ff4b577"
+    },
+    {
+      "path": "/assets/articles/measure-folding-laundry-drying-rack-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 28402,
+      "sha256": "6cfdade0dbcd86aae207da20226561bc9931721eaed79b716f8ff474666defec",
+      "sourceSha256": "6c1dc67af2789eca3f77e1f04917f8111d63f6b39544c3bb5a1b896f8ff4b577"
+    },
+    {
+      "path": "/assets/articles/measure-folding-laundry-drying-rack-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 76030,
+      "sha256": "68fa6135afa6316bf1bf8531192935b52912dbe0b3ec3841331b2f41d2930a2e",
+      "sourceSha256": "f435bb1f33a679b6c3797501cc1f59ef665c79aaa459c7e946aa28c7e91e7228"
+    },
+    {
+      "path": "/assets/social/measure-folding-laundry-drying-rack-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 143604,
+      "sha256": "4d52a8dd65a683cfdb16f21be2dd285671f539b86ffc3dcd1c3e3d498e37e6b4",
+      "sourceSha256": "6c1dc67af2789eca3f77e1f04917f8111d63f6b39544c3bb5a1b896f8ff4b577"
+    },
+    {
+      "path": "/assets/social/measure-folding-laundry-drying-rack-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 173054,
+      "sha256": "8d32a6fbfb3f42223d3113aaab8abd857612cac1bf950c8d59ae1b00e87bd331",
+      "sourceSha256": "f435bb1f33a679b6c3797501cc1f59ef665c79aaa459c7e946aa28c7e91e7228"
+    }
+  ]
+}

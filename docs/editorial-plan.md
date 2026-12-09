@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Sixty-three guides are published as of December 8, 2026, including the cotton towel patch guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Sixty-four guides are published as of December 9, 2026, including the folding laundry rack guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -182,3 +182,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 7, 2026 (Europe/Bratislava): “How to Fit a Pot to a Bare Amaryllis Bulb” — `/articles/pot-bare-amaryllis-bulb/`. Garden-patio cluster. Inside pot measurements, original three-inch bulb example, planting depth, drainage and two original illustrations. Next rotation: renter-friendly or DIY-home.
 
 - December 8, 2026 (Europe/Bratislava): “How to Patch a Worn Cotton Kitchen Towel” — `/articles/patch-worn-cotton-kitchen-towel/`. DIY-home cluster. Fabric suitability, measured patch example, and two original illustrations. Next rotation: renter-friendly or small-spaces.
+
+- December 9, 2026 (Europe/Bratislava): “Measure for a Folding Laundry Drying Rack” — `/articles/measure-folding-laundry-drying-rack/`. Small-spaces cluster. Open, loaded, and folded clearance worksheet and two original illustrations. Next rotation: renter-friendly or practical-solutions.
