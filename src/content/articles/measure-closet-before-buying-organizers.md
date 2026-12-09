@@ -80,3 +80,5 @@ IKEA's PAX planning page illustrates why this matters: that system has its own a
 A freestanding cabinet may require anchoring for tip-over prevention. The CPSC's linked anchoring guide explains that concern; putting a cabinet inside a closet does not turn it into a loose storage bin. Renters should obtain permission for required attachments and choose another solution if safe installation cannot be completed.
 
 For more small-space decisions, see [organizing kitchen drawers before buying inserts](/articles/organize-small-kitchen-drawers/) and [planning an entryway without a closet](/articles/small-entryway-without-a-closet/). The same useful question applies in each place: can you reach what you need without first moving something else?
+
+If the closet also stores laundry equipment, [measure a folding drying rack](/articles/measure-folding-laundry-drying-rack/) at the narrowest point along its storage route.
