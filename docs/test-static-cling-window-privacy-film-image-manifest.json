@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-10",
+  "assets": [
+    {
+      "path": "/assets/articles/test-static-cling-window-privacy-film-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 49246,
+      "sha256": "a7ea931f9d5936a11aba5f7c795b77c1098f9c8d7e040fbdc505f6e30c148b0d",
+      "sourceSha256": "850394ec5457f2a1d16a63cc34f07fa9a86390a4df0c530c42604c2f7b15d879"
+    },
+    {
+      "path": "/assets/articles/test-static-cling-window-privacy-film-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 17546,
+      "sha256": "0c3ce77c9eb498c1785fc4bc753280dbb1bd9484207e73fbfb5794134c6beec5",
+      "sourceSha256": "850394ec5457f2a1d16a63cc34f07fa9a86390a4df0c530c42604c2f7b15d879"
+    },
+    {
+      "path": "/assets/articles/test-static-cling-window-privacy-film-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 46406,
+      "sha256": "1ce8e83347f8be64dfbe269178329769481246417160eedaafdc720cd765b33e",
+      "sourceSha256": "1598d48c0308f4cc6eeee34621363704f423998f2a48b2d6adf70bb1017a3868"
+    },
+    {
+      "path": "/assets/social/test-static-cling-window-privacy-film-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 93485,
+      "sha256": "59c3f1210af004890b3533982b06ff92b7b0d2caf805a1f70027f59c2e7a2eac",
+      "sourceSha256": "850394ec5457f2a1d16a63cc34f07fa9a86390a4df0c530c42604c2f7b15d879"
+    },
+    {
+      "path": "/assets/social/test-static-cling-window-privacy-film-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 144535,
+      "sha256": "d377ff05cd592e5afec3edc55309851cdc0a5a421ead2c9f7d08f797ce67b325",
+      "sourceSha256": "1598d48c0308f4cc6eeee34621363704f423998f2a48b2d6adf70bb1017a3868"
+    }
+  ]
+}
