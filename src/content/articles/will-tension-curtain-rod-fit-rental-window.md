@@ -73,3 +73,5 @@ Here is a hypothetical example. At the front of a rental window recess, a renter
 Read the rules for the actual unit, including any requirements for window coverings visible from outside. If management needs to approve the change, send a photo of the two contact areas and the exact product instructions. Use our [guide to asking about a small rental update](/articles/ask-landlord-permission-rental-update/) to make the request specific.
 
 Once the location and product match, follow the manufacturer's installation and removal directions. Check normal curtain and window movement with the actual fabric in place. If the rod shifts or the finish starts to lift, remove it as directed and reassess the setup. Save the instructions with a photo of the original window, as described in our [rental room documentation guide](/articles/document-rental-room-before-decorating/).
+
+If the window only needs privacy across part of the glass, use the [static-cling film sample test](/articles/test-static-cling-window-privacy-film/) to check the sightline and compare daytime and nighttime views.
