@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Sixty-five guides are published as of December 10, 2026, including the static-cling privacy film guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Sixty-six guides are published as of December 11, 2026, including the leftover seed test guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -186,3 +186,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 9, 2026 (Europe/Bratislava): “Measure for a Folding Laundry Drying Rack” — `/articles/measure-folding-laundry-drying-rack/`. Small-spaces cluster. Open, loaded, and folded clearance worksheet and two original illustrations. Next rotation: renter-friendly or practical-solutions.
 
 - December 10, 2026 (Europe/Bratislava): “Test Static-Cling Privacy Film on a Rental Window” — `/articles/test-static-cling-window-privacy-film/`. Renter-friendly cluster. Paper sightline preview, daylight and nighttime film checks, and two original illustrations. Next rotation: garden-patio or practical-solutions.
+
+- December 11, 2026 (Europe/Bratislava): “Test Leftover Garden Seeds With a Paper Towel” — `/articles/test-leftover-seeds-paper-towel/`. Garden-patio cluster. Ten-seed test, patio pea sowing example, and two original illustrations. Next rotation: practical-solutions or DIY-home.

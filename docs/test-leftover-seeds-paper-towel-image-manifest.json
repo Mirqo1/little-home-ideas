@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-11",
+  "assets": [
+    {
+      "path": "/assets/articles/test-leftover-seeds-paper-towel-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 148592,
+      "sha256": "872eb2afc5489e06db601415d2712df919586247d11c5b796bd0d052b83a8d2c",
+      "sourceSha256": "1ef12817453ca2b0d14644242e745f3b91239bf55bd5b1007ef4f0d3358330a7"
+    },
+    {
+      "path": "/assets/articles/test-leftover-seeds-paper-towel-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 46228,
+      "sha256": "59a2fa219c5a767f77f4e70e5b61b06d87dc7b034401898d931ad5ce036cc8e9",
+      "sourceSha256": "1ef12817453ca2b0d14644242e745f3b91239bf55bd5b1007ef4f0d3358330a7"
+    },
+    {
+      "path": "/assets/articles/test-leftover-seeds-paper-towel-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 119816,
+      "sha256": "30c97c00cf9ae91f87d6c167e00972c7a3927e4ee348a57d6efbf0c6b08a7900",
+      "sourceSha256": "7d99c4d4436554e31af0da71b2e5708792e4b10f007da485e27e7d337ad6ec74"
+    },
+    {
+      "path": "/assets/social/test-leftover-seeds-paper-towel-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 186972,
+      "sha256": "545cf32879f71a9c004798b54a933bc459eba463742c381c20d6987f25930d71",
+      "sourceSha256": "1ef12817453ca2b0d14644242e745f3b91239bf55bd5b1007ef4f0d3358330a7"
+    },
+    {
+      "path": "/assets/social/test-leftover-seeds-paper-towel-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 239949,
+      "sha256": "6f7bf1c364959dc0d1f97e9c589c1c3a38c8b695b2e7b04bf80397cce6dff682",
+      "sourceSha256": "7d99c4d4436554e31af0da71b2e5708792e4b10f007da485e27e7d337ad6ec74"
+    }
+  ]
+}
