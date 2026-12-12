@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-12",
+  "assets": [
+    {
+      "path": "/assets/articles/check-dishwasher-spray-arm-clearance-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 97096,
+      "sha256": "728d6bd375a76762a20a09b4e3f18eea100ce00641154e425b1362d1f63c1f33",
+      "sourceSha256": "e85f3aa8d606b3972b4e1237cc5af7cd2117f6a286734b3b7777bd3146c6405d"
+    },
+    {
+      "path": "/assets/articles/check-dishwasher-spray-arm-clearance-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 38588,
+      "sha256": "63e0dafc4f392993f3bcca5f7896ae5bf1bf4756caf1ebd2ef2e2d7874cfdb96",
+      "sourceSha256": "e85f3aa8d606b3972b4e1237cc5af7cd2117f6a286734b3b7777bd3146c6405d"
+    },
+    {
+      "path": "/assets/articles/check-dishwasher-spray-arm-clearance-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 82616,
+      "sha256": "0003d1be51aa0eae31eeeb6d1c2bb6a029d1462d7229e9fcfa99a6d221905f0d",
+      "sourceSha256": "8e37b70448d6b078079a08e8d1be84412950f8a473e6718f845c7addc521fc84"
+    },
+    {
+      "path": "/assets/social/check-dishwasher-spray-arm-clearance-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 149268,
+      "sha256": "30cc238667d7eb8298e8e6aed6f5d27d92a036aa6507a2519836549e00b3e827",
+      "sourceSha256": "e85f3aa8d606b3972b4e1237cc5af7cd2117f6a286734b3b7777bd3146c6405d"
+    },
+    {
+      "path": "/assets/social/check-dishwasher-spray-arm-clearance-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 189847,
+      "sha256": "f72086d6b50c7f2de3f04ef4b074b69c9d47772fc451401c9dfba820fe5984ec",
+      "sourceSha256": "8e37b70448d6b078079a08e8d1be84412950f8a473e6718f845c7addc521fc84"
+    }
+  ]
+}

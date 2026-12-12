@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Sixty-six guides are published as of December 11, 2026, including the leftover seed test guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Sixty-seven guides are published as of December 12, 2026, including the dishwasher clearance guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -188,3 +188,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 10, 2026 (Europe/Bratislava): “Test Static-Cling Privacy Film on a Rental Window” — `/articles/test-static-cling-window-privacy-film/`. Renter-friendly cluster. Paper sightline preview, daylight and nighttime film checks, and two original illustrations. Next rotation: garden-patio or practical-solutions.
 
 - December 11, 2026 (Europe/Bratislava): “Test Leftover Garden Seeds With a Paper Towel” — `/articles/test-leftover-seeds-paper-towel/`. Garden-patio cluster. Ten-seed test, patio pea sowing example, and two original illustrations. Next rotation: practical-solutions or DIY-home.
+
+- December 12, 2026 (Europe/Bratislava): “Check Dishwasher Spray Arm Clearance Before You Run a Load” — `/articles/check-dishwasher-spray-arm-clearance/`. Practical-solutions cluster. Loaded spray-arm clearance, worked loading example, and two original illustrations. Next rotation: DIY-home or small-spaces.
