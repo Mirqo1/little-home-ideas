@@ -78,3 +78,5 @@ Put dry dishes away and clean the rack and tray using their own care directions.
 If you intend to store the rack between sessions, check that it is clean, dry, and easy to retrieve. Finish by leaving the sink usable and restoring the preparation space. Repeat the trial after a larger meal to see which stage needs adjusting while the details are fresh.
 
 If your everyday dish towel has a worn spot, see [how to patch a cotton kitchen towel](/articles/patch-worn-cotton-kitchen-towel/) before replacing it.
+
+If a baking sheet is your only handwash item, [check the dishwasher spray arm clearance](/articles/check-dishwasher-spray-arm-clearance/) to see whether the sheet can safely fit in a different position next time.
