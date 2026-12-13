@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Sixty-seven guides are published as of December 12, 2026, including the dishwasher clearance guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Sixty-eight guides are published as of December 13, 2026, including the picture frame mat guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -190,3 +190,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 11, 2026 (Europe/Bratislava): “Test Leftover Garden Seeds With a Paper Towel” — `/articles/test-leftover-seeds-paper-towel/`. Garden-patio cluster. Ten-seed test, patio pea sowing example, and two original illustrations. Next rotation: practical-solutions or DIY-home.
 
 - December 12, 2026 (Europe/Bratislava): “Check Dishwasher Spray Arm Clearance Before You Run a Load” — `/articles/check-dishwasher-spray-arm-clearance/`. Practical-solutions cluster. Loaded spray-arm clearance, worked loading example, and two original illustrations. Next rotation: DIY-home or small-spaces.
+
+- December 13, 2026 (Europe/Bratislava): “Measure a Picture Frame Mat Before You Trim the Print” — `/articles/measure-picture-frame-mat-opening/`. DIY-home cluster. Mat overlap, paper preview, and two original illustrations. Next rotation: small-spaces or renter-friendly.

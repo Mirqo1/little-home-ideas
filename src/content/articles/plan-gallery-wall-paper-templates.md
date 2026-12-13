@@ -68,3 +68,5 @@ Once you choose an arrangement, photograph it straight on and record the dimensi
 Before mounting, confirm permission, wall construction, frame weight, and the exact product's limits. Command's picture-strip guidance includes restrictions on wallpaper, locations over beds, and valuable or irreplaceable items. Check the full instructions for the product you intend to use, including surface preparation, waiting times, and removal access. Our [removable-hook checklist](/articles/removable-hooks-rental-wall-checklist/) explains the questions to resolve before choosing an adhesive product. [Command picture-hanging instructions](https://www.command.com/3M/en_US/command/how-to-use/picture-hanging-strips/)
 
 Keep your chosen layout even if the mounting method still needs resolving. You can finish the visual decision and return to installation once the requirements are clear. For more ways to work with the room you have, see our [living room refresh guide](/articles/reversible-living-room-updates/).
+
+If a frame has a mat, [preview the opening over the print](/articles/measure-picture-frame-mat-opening/) before committing to the frame and cutting its wall template.
