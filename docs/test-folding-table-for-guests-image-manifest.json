@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-14",
+  "assets": [
+    {
+      "path": "/assets/articles/test-folding-table-for-guests-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 138800,
+      "sha256": "3ce293135997226ebac5fb657b85e6c443a2ae5d38da40b7ae257dbb0022fc7c",
+      "sourceSha256": "932ce699645630291c66b69efd4bbbf72ed2ae31e197b6e5db3113f7470f20dc"
+    },
+    {
+      "path": "/assets/articles/test-folding-table-for-guests-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 42956,
+      "sha256": "b056aad35c6f885fee60dddd0dd17081ce2365181aff199cfb73cb7ceaac8447",
+      "sourceSha256": "932ce699645630291c66b69efd4bbbf72ed2ae31e197b6e5db3113f7470f20dc"
+    },
+    {
+      "path": "/assets/articles/test-folding-table-for-guests-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 87202,
+      "sha256": "a94415b53d8c57ff56762d6359c39c023ce77f43aa2fb0495400868ba638262e",
+      "sourceSha256": "ee48f3b1e070ff77ce06cd1508a7f546ff28049e47744122dfe48c79f91c1594"
+    },
+    {
+      "path": "/assets/social/test-folding-table-for-guests-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 176085,
+      "sha256": "cb0cc5517dae217c03ec85e6415b8265a166f303ef903c708160de7ad57670f5",
+      "sourceSha256": "932ce699645630291c66b69efd4bbbf72ed2ae31e197b6e5db3113f7470f20dc"
+    },
+    {
+      "path": "/assets/social/test-folding-table-for-guests-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 201422,
+      "sha256": "302bf3beb645ccff2cd8274a16c443c11deb25f1ffeafcdb29b459c51976aac2",
+      "sourceSha256": "ee48f3b1e070ff77ce06cd1508a7f546ff28049e47744122dfe48c79f91c1594"
+    }
+  ]
+}
