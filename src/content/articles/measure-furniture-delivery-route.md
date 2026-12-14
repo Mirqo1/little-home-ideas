@@ -83,3 +83,5 @@ If the furniture is for a patio or balcony, the [Patio & Balcony Layout Planner]
 Once the provider has confirmed the route, move loose shoes, small tables, and other personal items out of that route. Keep shared access and exits clear. Confirm who will be present and any building arrangements the service requires.
 
 Let the delivery team assess handling on arrival. This worksheet is a shopping aid, not an instruction to lift, tilt, dismantle, or force heavy furniture through a tight opening. For a smaller room refresh while you compare options, see [reversible living room updates](/articles/reversible-living-room-updates/).
+
+For a folding table, the delivery route is just the first check. [Test the table with chairs in use](/articles/test-folding-table-for-guests/) to see whether it leaves a clear route while guests sit and stand.
