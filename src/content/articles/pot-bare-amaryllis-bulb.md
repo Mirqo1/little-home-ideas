@@ -50,3 +50,5 @@ Put some fresh, well-drained potting mix in the bottom and set the bulb upright 
 For the first watering, set the pot in the sink, moisten the mix thoroughly, and let it drain before returning it to its saucer. For later checks, Minnesota Extension recommends watering when the top two inches of mix feel dry. Check the mix rather than watering just because a day on the calendar arrived, and empty the saucer after watering. [Minnesota Extension watering guidance](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/amaryllis)
 
 Use our [window light guide](/articles/check-window-light-before-buying-houseplants/) to compare candidate spots for the growing plant. If your gift is a paperwhite instead, follow the separate [paperwhite bowl method](/articles/grow-paperwhites-in-pebbles-indoors/), which uses pebbles and a different water setup.
+
+If the pot will sit on a narrow shelf, [measure the saucer and shelf together](/articles/measure-houseplant-saucer-fit/) so the saucer sits flat and is easy to empty.
