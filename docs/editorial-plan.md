@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Sixty-nine guides are published as of December 14, 2026, including the folding table layout guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Seventy guides are published as of December 15, 2026, including the houseplant saucer guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -194,3 +194,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 13, 2026 (Europe/Bratislava): “Measure a Picture Frame Mat Before You Trim the Print” — `/articles/measure-picture-frame-mat-opening/`. DIY-home cluster. Mat overlap, paper preview, and two original illustrations. Next rotation: small-spaces or renter-friendly.
 
 - December 14, 2026 (Europe/Bratislava): “Test a Folding Table Layout Before Guests Arrive” — `/articles/test-folding-table-for-guests/`. Small-spaces cluster. Chair travel, serving route, and two original illustrations. Next rotation: renter-friendly or garden-patio.
+
+- December 15, 2026 (Europe/Bratislava): “Measure a Houseplant Saucer for a Narrow Shelf” — `/articles/measure-houseplant-saucer-fit/`. Garden-patio cluster. Pot base, usable shelf depth, saucer comparison, and two original illustrations. Next rotation: renter-friendly or practical-solutions.

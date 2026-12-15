@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-15",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-houseplant-saucer-fit-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 111500,
+      "sha256": "dccdedb59728144598067b1cfb3ecd6ff46da71e516055dc4e4de3898d4fa9f3",
+      "sourceSha256": "4bc3b3b758e5bc9bd257e51c30c00551bd6bd2661eb47017db163bc75976defd"
+    },
+    {
+      "path": "/assets/articles/measure-houseplant-saucer-fit-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 35310,
+      "sha256": "d347ab5837d38d13b8aecdebced4534165642affea2c16780e8ba91b7a854a9c",
+      "sourceSha256": "4bc3b3b758e5bc9bd257e51c30c00551bd6bd2661eb47017db163bc75976defd"
+    },
+    {
+      "path": "/assets/articles/measure-houseplant-saucer-fit-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 77262,
+      "sha256": "9341f3b56502cc938a0e92e7474f36cd0b86fc02d5ea2828901a05081a217881",
+      "sourceSha256": "9984390f32aee39b37ccad6747556494bcea940c16e3a4668d26fbb24fe43e0e"
+    },
+    {
+      "path": "/assets/social/measure-houseplant-saucer-fit-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 161987,
+      "sha256": "0432b9054d437d8342d90997090b96862f4dff0c357ae95afe3d742f51a6f687",
+      "sourceSha256": "4bc3b3b758e5bc9bd257e51c30c00551bd6bd2661eb47017db163bc75976defd"
+    },
+    {
+      "path": "/assets/social/measure-houseplant-saucer-fit-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 174453,
+      "sha256": "e83fe3fbff4ace22eaab9060de8a92a1cb1083301cd5b2cdbe3996ba4c16253c",
+      "sourceSha256": "9984390f32aee39b37ccad6747556494bcea940c16e3a4668d26fbb24fe43e0e"
+    }
+  ]
+}
