@@ -55,3 +55,5 @@ A short message can give maintenance something to check:
 > The bathroom fan was audible throughout my shower. It stopped about 10 minutes afterward, while the upper half of the mirror was still fogged. The grille is above my reach. Could you check airflow at the grille, confirm the exhaust goes outside, and check the timer?
 
 Include the room location and approximate date and time. If the switch does nothing or the fan behaves unusually, describe exactly what you observed. Keep a dated copy so you can share a comparable observation after service. The same approach works for another symptom you can document without changing the property. See [how to report a drafty rental entry door](/articles/check-drafty-rental-entry-door/).
+
+For a bathroom sink with a weak stream, use the [faucet flow log](/articles/log-low-flow-rental-bathroom-faucet/) to record a separate symptom for maintenance.
