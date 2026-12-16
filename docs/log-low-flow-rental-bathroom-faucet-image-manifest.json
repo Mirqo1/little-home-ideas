@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-16",
+  "assets": [
+    {
+      "path": "/assets/articles/log-low-flow-rental-bathroom-faucet-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 68914,
+      "sha256": "631a8a200d7f8c8b382a996a01158446c19761b82b322087bcaac13c9b5e95ab",
+      "sourceSha256": "a7d18c65c4aeef8fc56ef45e9e8f4899b7f8de41eed43d4fb1c00f3cdb3cc076"
+    },
+    {
+      "path": "/assets/articles/log-low-flow-rental-bathroom-faucet-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 22858,
+      "sha256": "ebe9840919a1ccd7864b01163da88f7efef12c2fa24a9c88f4e6a555af394b65",
+      "sourceSha256": "a7d18c65c4aeef8fc56ef45e9e8f4899b7f8de41eed43d4fb1c00f3cdb3cc076"
+    },
+    {
+      "path": "/assets/articles/log-low-flow-rental-bathroom-faucet-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 83124,
+      "sha256": "646a7a42415cd6ca321707cc6196dca4e113b2303cb606103912339355205f65",
+      "sourceSha256": "878fcfc3068aca89e1e44d8380aa9c4f93b45b3b6e5429a81befe8484b20a61c"
+    },
+    {
+      "path": "/assets/social/log-low-flow-rental-bathroom-faucet-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 112594,
+      "sha256": "865dada6f4740368390223b9cc8cd6f2681c22cc5bb9261a7e220e9b18a86044",
+      "sourceSha256": "a7d18c65c4aeef8fc56ef45e9e8f4899b7f8de41eed43d4fb1c00f3cdb3cc076"
+    },
+    {
+      "path": "/assets/social/log-low-flow-rental-bathroom-faucet-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 172835,
+      "sha256": "7b3418ec057bf053ceddb5f15e4c497a3c5ec5ee4cfa669e2357a43581421bcf",
+      "sourceSha256": "878fcfc3068aca89e1e44d8380aa9c4f93b45b3b6e5429a81befe8484b20a61c"
+    }
+  ]
+}
