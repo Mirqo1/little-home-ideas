@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-17",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-freezer-soup-portions-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 76876,
+      "sha256": "c14f29c287d75fe5b355f3bf53006c9c9131e65b7398af6d044cc9e7567922ad",
+      "sourceSha256": "983a41965e3e6ddafe4235d6866534fdbab0fa8b5766614db1a5a4fdec97bee2"
+    },
+    {
+      "path": "/assets/articles/measure-freezer-soup-portions-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 23940,
+      "sha256": "3f87fe6b5457b1b85f75c8542764abce60d4e212740aab95dfa73b86053df81a",
+      "sourceSha256": "983a41965e3e6ddafe4235d6866534fdbab0fa8b5766614db1a5a4fdec97bee2"
+    },
+    {
+      "path": "/assets/articles/measure-freezer-soup-portions-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 73046,
+      "sha256": "3f1909a9dcf050edfc257626dad0deba8104dabcaff821d86c13e7b2208caecf",
+      "sourceSha256": "1cf75d8309a393cf58c4eb3b7980cef513cb0d1ee0e2ba7517592612f1ca76be"
+    },
+    {
+      "path": "/assets/social/measure-freezer-soup-portions-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 124707,
+      "sha256": "3516b22697bef75f36352a21f5e3fcd29198d4c023d675e92052cb0c55e6c0aa",
+      "sourceSha256": "983a41965e3e6ddafe4235d6866534fdbab0fa8b5766614db1a5a4fdec97bee2"
+    },
+    {
+      "path": "/assets/social/measure-freezer-soup-portions-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 171784,
+      "sha256": "7aaed3cca3cd0112e3605a70dc8d6fdc57b12b4fa9a31d2963e852fb14eb3de2",
+      "sourceSha256": "1cf75d8309a393cf58c4eb3b7980cef513cb0d1ee0e2ba7517592612f1ca76be"
+    }
+  ]
+}

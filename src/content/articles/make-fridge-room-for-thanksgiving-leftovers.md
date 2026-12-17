@@ -67,3 +67,5 @@ Refrigerate or freeze perishable leftovers promptly, within **two hours** of coo
 Write the dish and date on each container. Plan to use promptly chilled refrigerated leftovers within **three to four days of cooking**, or freeze them within that period for longer storage. [FoodSafety.gov storage guidance](https://www.foodsafety.gov/blog/prevent-illness-c-perfringens) Put the portions you plan to eat first near the front where you will see them. The next time you host, look at which dishes filled more containers than expected and adjust the plan while those details are fresh.
 
 If restocking makes the door bounce back, check where containers and door bins meet before adjusting anything. [Refrigerator door closure checklist](/articles/check-fridge-door-closure/)
+
+For soup headed to the freezer, [measure the usable portion size in each container](/articles/measure-freezer-soup-portions/) before filling it.
