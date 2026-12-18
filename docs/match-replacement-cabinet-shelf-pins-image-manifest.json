@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-18",
+  "assets": [
+    {
+      "path": "/assets/articles/match-replacement-cabinet-shelf-pins-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 96302,
+      "sha256": "b1fe426cbadfba0e3b1a165fdc8947d19123d664ea2dae2f6eeea48d2fd3e119",
+      "sourceSha256": "ac90dd94042360e75fb282962dc741d4b58db7d59594e2c25635229a4e469207"
+    },
+    {
+      "path": "/assets/articles/match-replacement-cabinet-shelf-pins-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 30532,
+      "sha256": "2ae10405406c0ab0499249a2c2ccf2f9820a29fee0fd47ae621c1f7cc376e8a9",
+      "sourceSha256": "ac90dd94042360e75fb282962dc741d4b58db7d59594e2c25635229a4e469207"
+    },
+    {
+      "path": "/assets/articles/match-replacement-cabinet-shelf-pins-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 48556,
+      "sha256": "bb3bcac18bfb1ccc17547e561c88ae332a6967e651a9890af12c2d8de9f87e43",
+      "sourceSha256": "ce1c50e7496dc5779cf09094c5107924777da2361e12f1a69727b07c5de24d31"
+    },
+    {
+      "path": "/assets/social/match-replacement-cabinet-shelf-pins-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 139921,
+      "sha256": "d9445b71e7ed2807cef65006ce44414852e99fcdb4a7b8b06d3ea2bb8d16037f",
+      "sourceSha256": "ac90dd94042360e75fb282962dc741d4b58db7d59594e2c25635229a4e469207"
+    },
+    {
+      "path": "/assets/social/match-replacement-cabinet-shelf-pins-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 127518,
+      "sha256": "9254f6f35469c88756e3d442013a7f481a60b621b04e6244dcee6bcef1cff95a",
+      "sourceSha256": "ce1c50e7496dc5779cf09094c5107924777da2361e12f1a69727b07c5de24d31"
+    }
+  ]
+}
