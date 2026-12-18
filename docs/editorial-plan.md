@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Seventy-two guides are published as of December 17, 2026, including the freezer soup portion guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Seventy-three guides are published as of December 18, 2026, including the cabinet shelf pin guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -200,3 +200,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 16, 2026 (Europe/Bratislava): “Log Low Flow at a Rental Bathroom Faucet” — `/articles/log-low-flow-rental-bathroom-faucet/`. Renter-friendly cluster. Cup timing, temperature comparison, maintenance message, and two original illustrations. Next rotation: practical-solutions or DIY-home.
 
 - December 17, 2026 (Europe/Bratislava): “Measure Soup Portions for Your Freezer Containers” — `/articles/measure-freezer-soup-portions/`. Practical-solutions cluster. Water fill test, portion comparison, and two original illustrations. Next rotation: DIY-home or small-spaces.
+
+- December 18, 2026 (Europe/Bratislava): “Match a Replacement Cabinet Shelf Pin” — `/articles/match-replacement-cabinet-shelf-pins/`. DIY-home cluster. Post diameter and length, ledge comparison, and two original illustrations. Next rotation: small-spaces or garden-patio.
