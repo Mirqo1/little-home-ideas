@@ -98,3 +98,5 @@ Before a holiday meal, take the matched sets one step further and [rehearse wher
 If lids repeatedly land on the counter, change the return location or reduce the number of unrelated items sharing that zone. Do not buy a bigger organizer until you know which problem it would solve. A rack cannot identify a mystery lid for you.
 
 Revisit the inventory when a piece is replaced, damaged, or no longer used. If you also need space for cleaning products, keep that a separate project with its own storage requirements; the [under-sink planning guide](/articles/under-sink-storage-around-pipes/) covers access and obstructions there. The food-container collection should remain a place to find intended pairs, not the new home for everything that no longer fits elsewhere.
+
+If the containers share a cabinet with mugs and bowls, [measure a shelf riser with your everyday dishes](/articles/measure-cabinet-shelf-riser/) before adding a second level.

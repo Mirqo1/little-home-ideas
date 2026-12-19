@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-19",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-cabinet-shelf-riser-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 74180,
+      "sha256": "fcda9c94fa1ea491754cc2593b29b7efeeee557091494a09b5303638b1cf411a",
+      "sourceSha256": "1fdc65d61bcb7b3a30fa0ac719003c378909229a03a734785a59ed89f5dd549d"
+    },
+    {
+      "path": "/assets/articles/measure-cabinet-shelf-riser-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 24526,
+      "sha256": "632e4cc775a3c108f65fce704248349fc0f230692a5cdd4703ab86261f339f91",
+      "sourceSha256": "1fdc65d61bcb7b3a30fa0ac719003c378909229a03a734785a59ed89f5dd549d"
+    },
+    {
+      "path": "/assets/articles/measure-cabinet-shelf-riser-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 51984,
+      "sha256": "2d979a5b418458339900f6152b0178dd5b93629a7d487b5ccf3e35896505458b",
+      "sourceSha256": "b0dfb3ceb5eef6933435a9c5e84ddd8cc91537b087b939a5aad246d509907ae3"
+    },
+    {
+      "path": "/assets/social/measure-cabinet-shelf-riser-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 126028,
+      "sha256": "f4e98603797319479bc03f66ea9c570b1814481e81063fab38eda9a83f872dd9",
+      "sourceSha256": "1fdc65d61bcb7b3a30fa0ac719003c378909229a03a734785a59ed89f5dd549d"
+    },
+    {
+      "path": "/assets/social/measure-cabinet-shelf-riser-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 154590,
+      "sha256": "667f791e9e29e4e4b8164924bf2777a5f088aa834eb15f8c22d1c03cd03d6a54",
+      "sourceSha256": "b0dfb3ceb5eef6933435a9c5e84ddd8cc91537b087b939a5aad246d509907ae3"
+    }
+  ]
+}
