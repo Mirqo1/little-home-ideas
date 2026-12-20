@@ -47,3 +47,5 @@ In this hypothetical example, you have 30 pea seeds left and use 10 for the test
 | Target and starting count | 6 plants; 6 ÷ 0.70 rounds up to 9 seeds | Nine is a rough starting count. Keep a few seeds in reserve in case fewer make it |
 
 A ten-seed sample is small, and a root on paper does not guarantee a vigorous seedling in potting mix. If missing plants would leave an important pot empty, keep a fresh packet as backup. If very few seeds sprout, double-check moisture, timing, and the packet's requirements before writing off the batch. Set the number of plants your space can support with the [three-pot container garden plan](/articles/container-garden-first-three-pots/) and use a [patio sunlight log](/articles/record-patio-sunlight-before-buying-plants/) when choosing where the pots will go.
+
+If your next batch will start indoors, [check the grow light and tray clearance](/articles/plan-one-tray-seed-starting-light/) before filling the cells.

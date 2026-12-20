@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-20",
+  "assets": [
+    {
+      "path": "/assets/articles/plan-one-tray-seed-starting-light-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 110256,
+      "sha256": "385551c5df4845bee7ba1cb5c8c3c4130a45d4fe5e88952585c4928cc178a72b",
+      "sourceSha256": "8f14388cec148c7e563e2daa2f9da638cdd2ce9ac75b090f5d4a465be006fc02"
+    },
+    {
+      "path": "/assets/articles/plan-one-tray-seed-starting-light-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 39754,
+      "sha256": "bc693fc89bc539ada34cbc11b8ea41a60fa31fce836495ca585a399e37b220ae",
+      "sourceSha256": "8f14388cec148c7e563e2daa2f9da638cdd2ce9ac75b090f5d4a465be006fc02"
+    },
+    {
+      "path": "/assets/articles/plan-one-tray-seed-starting-light-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 96386,
+      "sha256": "bd64930f761af996798778504309c063f71e65faf731f22f4079d08cf30ed421",
+      "sourceSha256": "f8eb1b140b18adfb38862a0d315d5a32af56d86e64092769c9a24c64a0d0b075"
+    },
+    {
+      "path": "/assets/social/plan-one-tray-seed-starting-light-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 154232,
+      "sha256": "0152c926a66f6ea5d9741a1cec4ba86902e8ed1fa9347fdafff97ee62628d8ba",
+      "sourceSha256": "8f14388cec148c7e563e2daa2f9da638cdd2ce9ac75b090f5d4a465be006fc02"
+    },
+    {
+      "path": "/assets/social/plan-one-tray-seed-starting-light-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 197338,
+      "sha256": "949e3a781d1b018320079e326b908645cd9da58902b3884253969e4e243bd93b",
+      "sourceSha256": "f8eb1b140b18adfb38862a0d315d5a32af56d86e64092769c9a24c64a0d0b075"
+    }
+  ]
+}
