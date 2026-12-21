@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Seventy-five guides are published as of December 20, 2026, including the seedling grow light guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Seventy-six guides are published as of December 21, 2026, including the portable humidifier care guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -206,3 +206,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 19, 2026 (Europe/Bratislava): “Measure a Cabinet Shelf Riser With the Dishes You Use” — `/articles/measure-cabinet-shelf-riser/`. Small-spaces cluster. Hinge clearance, bowl lift, mug access, and two original illustrations. Next rotation: garden-patio or renter-friendly.
 
 - December 20, 2026 (Europe/Bratislava): “Set Up a Grow Light for One Seedling Tray” — `/articles/plan-one-tray-seed-starting-light/`. Garden-patio cluster. Fixture coverage, shelf clearance example, timer check, and two original illustrations. Next rotation: renter-friendly or practical-solutions.
+
+- December 21, 2026 (Europe/Bratislava): “Make a Care Plan for a Portable Humidifier” — `/articles/plan-portable-humidifier-care/`. Practical-solutions cluster. Room humidity log, daily tank care, and two original illustrations. Next rotation: renter-friendly or DIY-home.
