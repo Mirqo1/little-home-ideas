@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-21",
+  "assets": [
+    {
+      "path": "/assets/articles/plan-portable-humidifier-care-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 111510,
+      "sha256": "8680a94b6dc1d7444f5bdc270e2d95bd1a9d96e31a287b0bb32c2913415289ff",
+      "sourceSha256": "85f4e6896129cb351843ab993ce0a11bded98bcbeb41952a77f38e702d2aaadf"
+    },
+    {
+      "path": "/assets/articles/plan-portable-humidifier-care-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 36460,
+      "sha256": "879db2a6acd44592364ceaba734476615fe18e8043099bb18c2270759f5be7ba",
+      "sourceSha256": "85f4e6896129cb351843ab993ce0a11bded98bcbeb41952a77f38e702d2aaadf"
+    },
+    {
+      "path": "/assets/articles/plan-portable-humidifier-care-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 91050,
+      "sha256": "fcddba1c33b8f62518650c189142171cfcfd939c1ef5b453a153b62d4e930aeb",
+      "sourceSha256": "a3d9f6ab817fa8fdd33fc0d651eb2910b9d1a9487b7291e4c58d8f6b71a6497d"
+    },
+    {
+      "path": "/assets/social/plan-portable-humidifier-care-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 150918,
+      "sha256": "1c4dfea5283b80cd5628cc0f4f97901be006ec2eb8a514da3dddf5542f463858",
+      "sourceSha256": "85f4e6896129cb351843ab993ce0a11bded98bcbeb41952a77f38e702d2aaadf"
+    },
+    {
+      "path": "/assets/social/plan-portable-humidifier-care-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 196471,
+      "sha256": "655b9c1a3c7d55513ffb9059cfd29bc996f3c89cd6e7d41f47d4f2d192b61093",
+      "sourceSha256": "a3d9f6ab817fa8fdd33fc0d651eb2910b9d1a9487b7291e4c58d8f6b71a6497d"
+    }
+  ]
+}

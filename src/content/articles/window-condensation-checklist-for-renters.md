@@ -60,3 +60,5 @@ An observation log cannot determine hidden moisture damage, legal responsibility
 For another place where moisture can be missed, see our [under-sink cabinet checklist](/articles/under-sink-storage-around-pipes/). Keep storage removable and inspection areas visible. Browse [practical home solutions](/practical-solutions/) for more measured, step-by-step home guidance.
 
 If moisture lingers after a shower, log what the fan and timer do before contacting maintenance. [Bathroom exhaust fan check for renters](/articles/check-bathroom-fan-rental/)
+
+If you use a portable humidifier, [log the room humidity and check for dampness during a short trial](/articles/plan-portable-humidifier-care/) before running it nightly.
