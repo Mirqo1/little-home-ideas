@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-22",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-curtains-before-hemming-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 85774,
+      "sha256": "5d159b588a7d48267de32b84522978a884130d6fcc4c2d816c35d1b3888ceceb",
+      "sourceSha256": "a329349d9697aa2741ac1aa44ed9a6e28ed9dc98ab67ef611a3cfc9747a88e6d"
+    },
+    {
+      "path": "/assets/articles/measure-curtains-before-hemming-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 18316,
+      "sha256": "3bcfec60690715015077fd18bb2fb8d6a45b649744c1ea9c346f39cdc244d552",
+      "sourceSha256": "a329349d9697aa2741ac1aa44ed9a6e28ed9dc98ab67ef611a3cfc9747a88e6d"
+    },
+    {
+      "path": "/assets/articles/measure-curtains-before-hemming-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 161976,
+      "sha256": "0440139b3bf82659543cd68fe65ff91a90b938fbcf5aca53e566ad15911a1671",
+      "sourceSha256": "1becde36be2f8a03b6f0a7aaae714ea2a7a55530cadb162d797b252edbaebee3"
+    },
+    {
+      "path": "/assets/social/measure-curtains-before-hemming-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 125544,
+      "sha256": "f28fd2eb9c11a24b96e2d611d5470a1b6823bf8d806b0ab3a0101206b286c5d0",
+      "sourceSha256": "a329349d9697aa2741ac1aa44ed9a6e28ed9dc98ab67ef611a3cfc9747a88e6d"
+    },
+    {
+      "path": "/assets/social/measure-curtains-before-hemming-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 277504,
+      "sha256": "0dd163daa85890be78c284399063d521eb90eceb009fc7dbe8ecacca936b08ff",
+      "sourceSha256": "1becde36be2f8a03b6f0a7aaae714ea2a7a55530cadb162d797b252edbaebee3"
+    }
+  ]
+}
