@@ -75,3 +75,5 @@ Read the rules for the actual unit, including any requirements for window coveri
 Once the location and product match, follow the manufacturer's installation and removal directions. Check normal curtain and window movement with the actual fabric in place. If the rod shifts or the finish starts to lift, remove it as directed and reassess the setup. Save the instructions with a photo of the original window, as described in our [rental room documentation guide](/articles/document-rental-room-before-decorating/).
 
 If the window only needs privacy across part of the glass, use the [static-cling film sample test](/articles/test-static-cling-window-privacy-film/) to check the sightline and compare daytime and nighttime views.
+
+Once the rod is secure, [measure the hanging panels before hemming](/articles/measure-curtains-before-hemming/) to check floor clearance on both sides.
