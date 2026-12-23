@@ -64,3 +64,5 @@ See [small patio layout planning](/articles/small-patio-furniture-layout/) befor
 Planning greenery indoors instead? [Check light at the exact window-side spot before buying a houseplant](/articles/check-window-light-before-buying-houseplants/). Indoor exposure needs its own observations rather than being inferred from the outdoor garden.
 
 If you have an open packet from a previous season, [test a small sample of the leftover seeds](/articles/test-leftover-seeds-paper-towel/) before planning how many to sow in each pot.
+
+Once you know which pots you’ll use, [estimate their combined potting mix volume](/articles/estimate-potting-mix-for-patio-containers/) before buying a bag.

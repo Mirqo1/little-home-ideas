@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-23",
+  "assets": [
+    {
+      "path": "/assets/articles/estimate-potting-mix-for-patio-containers-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 153422,
+      "sha256": "4675237b08372e88288c0bd8981c38e7a099f4cd3bbd128bbc8b9ece19ad3cc7",
+      "sourceSha256": "eac7babdcd6fa316f87e108edf63ce8bfd394623e312b232e84235289425072d"
+    },
+    {
+      "path": "/assets/articles/estimate-potting-mix-for-patio-containers-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 45508,
+      "sha256": "d9042b8a854d009b41779fa36c415358c82e5d0d27f620496c805dcbe2e3a50e",
+      "sourceSha256": "eac7babdcd6fa316f87e108edf63ce8bfd394623e312b232e84235289425072d"
+    },
+    {
+      "path": "/assets/articles/estimate-potting-mix-for-patio-containers-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 181364,
+      "sha256": "9d69b27c610f42c112836c3c62be08201fbc854857449008e3d70628178dc80d",
+      "sourceSha256": "cbd63051ee3422465a5df7b0068bd26b5d1bad70ba8c7666794bea7fd9b6ecf2"
+    },
+    {
+      "path": "/assets/social/estimate-potting-mix-for-patio-containers-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 185961,
+      "sha256": "3debb4b8f078518cfb4f7db9a901234b4efefe6a707e31c5dfdc5659d25a7e8e",
+      "sourceSha256": "eac7babdcd6fa316f87e108edf63ce8bfd394623e312b232e84235289425072d"
+    },
+    {
+      "path": "/assets/social/estimate-potting-mix-for-patio-containers-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 315690,
+      "sha256": "ab289ee75eddc5b69d0d3b1a3ba7c10e0368e257b79f0959dfe2f1c61e713163",
+      "sourceSha256": "cbd63051ee3422465a5df7b0068bd26b5d1bad70ba8c7666794bea7fd9b6ecf2"
+    }
+  ]
+}
