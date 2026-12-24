@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-24",
+  "assets": [
+    {
+      "path": "/assets/articles/measure-christmas-ornament-storage-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 117034,
+      "sha256": "a20df173797dfc5e0039ee61ca1bc312b493f4f8c6dcfc8aad9078b1d9998c8d",
+      "sourceSha256": "e9e92c5a1552c101db6ce40f4aa9750f43c52681b7193b5e9d756035296027c4"
+    },
+    {
+      "path": "/assets/articles/measure-christmas-ornament-storage-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 39224,
+      "sha256": "582cc0e04d63da74f7934f479313f916f0de018efece903a6b4bb2eba202b8ae",
+      "sourceSha256": "e9e92c5a1552c101db6ce40f4aa9750f43c52681b7193b5e9d756035296027c4"
+    },
+    {
+      "path": "/assets/articles/measure-christmas-ornament-storage-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 147534,
+      "sha256": "f18588d35a83fa1db6bbb2ae33198b285bf51c625646e5bbfecec59a1583ed5a",
+      "sourceSha256": "5a4f1b5e03e1edbf15e5b2dcec78adc0efc31b4b4a954ccc573fa07c6b4ed1f7"
+    },
+    {
+      "path": "/assets/social/measure-christmas-ornament-storage-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 166417,
+      "sha256": "11fa65b27e868bdf69a9697b627e1ecd27b1ace51076c1581d5e973dbae06637",
+      "sourceSha256": "e9e92c5a1552c101db6ce40f4aa9750f43c52681b7193b5e9d756035296027c4"
+    },
+    {
+      "path": "/assets/social/measure-christmas-ornament-storage-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 272273,
+      "sha256": "fa0f4829b0751f1d24b9d17d592a31bfdfecc57341a9dc0fd490562b658a5b18",
+      "sourceSha256": "5a4f1b5e03e1edbf15e5b2dcec78adc0efc31b4b4a954ccc573fa07c6b4ed1f7"
+    }
+  ]
+}

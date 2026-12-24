@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Seventy-eight guides are published as of December 23, 2026, including the patio potting mix guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Seventy-nine guides are published as of December 24, 2026, including the Christmas ornament storage guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -212,3 +212,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 22, 2026 (Europe/Bratislava): “Measure Curtains Before Hemming Them Without Sewing” — `/articles/measure-curtains-before-hemming/`. DIY-home cluster. Hanging-panel measurements, floor clearance example, and two original illustrations. Next rotation: small-spaces or garden-patio.
 
 - December 23, 2026 (Europe/Bratislava): “Estimate Potting Mix for the Patio Containers You Own” — `/articles/estimate-potting-mix-for-patio-containers/`. Garden-patio cluster. Fill-line test, three-pot worked example, and two original illustrations. Next rotation: small-spaces or renter-friendly.
+
+- December 24, 2026 (Europe/Bratislava): “Measure Christmas Ornaments Before Choosing a Storage Box” — `/articles/measure-christmas-ornament-storage/`. Small-spaces cluster. Compartment fit, odd-shape worksheet, and two original illustrations. Next rotation: renter-friendly or practical-solutions.
