@@ -73,3 +73,5 @@ After the first session, close the kit and return it to its intended spot. Check
 Finish by clearing the table for its next use. A kit that is easy to take out and return is more useful in a small home than a large supply collection that has no convenient place to go.
 
 For a small boxed gift, [try a fabric square you already own](/articles/wrap-boxed-gift-fabric-square/). Check the folds and knot with the actual box, then decide whether the cloth goes with the gift or returns to your kit.
+
+If your holiday ornaments share the same closet, [measure their compartments and the closed box](/articles/measure-christmas-ornament-storage/) before reserving shelf space.
