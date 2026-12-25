@@ -42,3 +42,5 @@ A 24-cell tray could cover the round ornaments and still leave six open cells. C
 </figure>
 
 Measure the closed box at its widest points, including handles or latches. Check the shelf depth and the clearance at the closet door, then try lifting the empty box into place. If that takes two hands, leave space to set it down before opening it. Use the [closet measurement guide](/articles/measure-closet-before-buying-organizers/) to check the narrowest part of the route. If wrapping supplies share the shelf, the [gift-wrap storage guide](/articles/pack-away-gift-wrapping-kit/) can help you group them in one place.
+
+If light strands share the shelf, [pack and label them by location](/articles/store-holiday-light-strands-by-location/) in a separate box to keep the cords away from fragile ornaments.
