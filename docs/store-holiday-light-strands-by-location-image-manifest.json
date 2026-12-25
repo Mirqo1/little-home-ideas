@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-25",
+  "assets": [
+    {
+      "path": "/assets/articles/store-holiday-light-strands-by-location-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 138376,
+      "sha256": "f56e3f9595ba43e08a100d20a5518f14b0b4173ded6b726312e7380fa1c71515",
+      "sourceSha256": "d72c4c86948259ac9a20522099c40b605ea301109bff8a1894e5453c3a96127d"
+    },
+    {
+      "path": "/assets/articles/store-holiday-light-strands-by-location-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 43340,
+      "sha256": "87ddce11b85cba12bbb35bee2cde1539bec883fd4c216aeca4cad33c7030a15c",
+      "sourceSha256": "d72c4c86948259ac9a20522099c40b605ea301109bff8a1894e5453c3a96127d"
+    },
+    {
+      "path": "/assets/articles/store-holiday-light-strands-by-location-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 120796,
+      "sha256": "673be8720de084be3d5921f2fa09cea0e343debd38701f985c35a36f5700bf9e",
+      "sourceSha256": "f40c145226d199601da6b5cc07ed2eb9c9d22e04a08fc3d216adbb95c41af262"
+    },
+    {
+      "path": "/assets/social/store-holiday-light-strands-by-location-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 180121,
+      "sha256": "49eb5c8c7a5c0cfe5aa3805c3c883a55bd8fbde7c808a501edb89b6e6cef3fea",
+      "sourceSha256": "d72c4c86948259ac9a20522099c40b605ea301109bff8a1894e5453c3a96127d"
+    },
+    {
+      "path": "/assets/social/store-holiday-light-strands-by-location-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 244493,
+      "sha256": "f050371f5b8274bc2a69bc605a05b5bfc85efef62009ed29686fa9b42814f845",
+      "sourceSha256": "f40c145226d199601da6b5cc07ed2eb9c9d22e04a08fc3d216adbb95c41af262"
+    }
+  ]
+}
