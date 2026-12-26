@@ -66,3 +66,5 @@ If gift-wrapping tools keep landing in the kitchen drawer, [build a kit that pac
 If tools have a home but washed dishes still occupy your preparation space, [plan a drying spot around your normal dish load](/articles/dry-dishes-small-kitchen-counter/). Check drainage and the put-away step before changing the rack.
 
 For a deep cookware drawer, check [pot lid rack clearance](/articles/pot-lid-drawer-clearance/) before assigning upright storage.
+
+If you want a removable liner under the organizer, [test a paper template against the drawer floor](/articles/cut-removable-drawer-liner-paper-template/) before cutting the liner.
