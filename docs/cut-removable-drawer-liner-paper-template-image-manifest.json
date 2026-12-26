@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-26",
+  "assets": [
+    {
+      "path": "/assets/articles/cut-removable-drawer-liner-paper-template-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 102348,
+      "sha256": "a904ebaa163a3889b2d25abda7f69609650fa8fbe72f44ab7765ac5b43f94f50",
+      "sourceSha256": "a4b55a87c0b21a61b73c2147bedb4d242fcd7201d5f765098d1423b5f93a0c20"
+    },
+    {
+      "path": "/assets/articles/cut-removable-drawer-liner-paper-template-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 32084,
+      "sha256": "9d48c213b6f88fb30c81ea7d0fb1fe4ace3e725cc474d3ae0ad5fdba3eacd8bc",
+      "sourceSha256": "a4b55a87c0b21a61b73c2147bedb4d242fcd7201d5f765098d1423b5f93a0c20"
+    },
+    {
+      "path": "/assets/articles/cut-removable-drawer-liner-paper-template-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 122472,
+      "sha256": "b011584202c3d3672cb499e9bb10c898050c02436f4689afac8cbadc4a68e228",
+      "sourceSha256": "c2aedda26bb0ad4ecd791b80a724c1a8f8bba090e3c147fbc392dc89cfc170fc"
+    },
+    {
+      "path": "/assets/social/cut-removable-drawer-liner-paper-template-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 150165,
+      "sha256": "42ac436906c2904f6b46ca0244610c299f4aa0afe1d255034ba13d94128a712b",
+      "sourceSha256": "a4b55a87c0b21a61b73c2147bedb4d242fcd7201d5f765098d1423b5f93a0c20"
+    },
+    {
+      "path": "/assets/social/cut-removable-drawer-liner-paper-template-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 240964,
+      "sha256": "1c359595dd8a0c1608dd284a3df4cb51016b9f9c082bcdaa10a07eb64ba21327",
+      "sourceSha256": "c2aedda26bb0ad4ecd791b80a724c1a8f8bba090e3c147fbc392dc89cfc170fc"
+    }
+  ]
+}
