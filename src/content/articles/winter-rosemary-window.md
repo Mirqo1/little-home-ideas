@@ -49,3 +49,5 @@ The shelf gets about 4½ hours in this hypothetical example. It is the stronger 
 Use a container with drainage holes and a potting mix that drains well. Check the mix with a finger before watering. Iowa State advises watering when the mix feels dry to the touch, before the herb wilts. When you do water, let the excess drain and empty the saucer before returning the pot to the shelf. Record how the mix feels on each check so a reminder prompts you to observe it instead of watering automatically. [Iowa State indoor herb guidance](https://yardandgarden.extension.iastate.edu/faq/can-i-grow-herbs-indoors-over-winter)
 
 Keep the rosemary entry separate from any plan for pots that will stay dormant outdoors. If you are sorting several patio containers, use the [winter plan for potted perennials](/articles/overwinter-potted-perennials-small-patio/) to record which plants need a different location or local advice.
+
+For a pot of chives, use the [winter chive harvest log](/articles/harvest-potted-chives-in-winter/) to check regrowth between cuts.
