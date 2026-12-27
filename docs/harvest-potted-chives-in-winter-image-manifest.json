@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-27",
+  "assets": [
+    {
+      "path": "/assets/articles/harvest-potted-chives-in-winter-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 110698,
+      "sha256": "646895ed6648d4f764d29d8c4c223cff9e9e775dd0d9a163722de223b5e73157",
+      "sourceSha256": "2e71713b2528c7733565736dd412cd3501081d9d0d2aa41eb8095fb04f20ea13"
+    },
+    {
+      "path": "/assets/articles/harvest-potted-chives-in-winter-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 40274,
+      "sha256": "b75ada3888e2e55b3c1256c58be3c5d9a29e02316ed3bf1f0ef92bd418d17691",
+      "sourceSha256": "2e71713b2528c7733565736dd412cd3501081d9d0d2aa41eb8095fb04f20ea13"
+    },
+    {
+      "path": "/assets/articles/harvest-potted-chives-in-winter-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 126442,
+      "sha256": "87893ddf9d27f60cd8c62b7e2ef944783f68575d9b962d600495aa6592aebe76",
+      "sourceSha256": "c2eb3f350f27d415db3d069bb27c1d4e8210ae70f1575031fd987bd4b8ab4850"
+    },
+    {
+      "path": "/assets/social/harvest-potted-chives-in-winter-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 158430,
+      "sha256": "16313ec4e2e5a682706b8beaed179dd8f1233a8c53eff8a5a4ab8590b609af96",
+      "sourceSha256": "2e71713b2528c7733565736dd412cd3501081d9d0d2aa41eb8095fb04f20ea13"
+    },
+    {
+      "path": "/assets/social/harvest-potted-chives-in-winter-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 255056,
+      "sha256": "596f52b6870ee2edc13ed2e1494938d50ce5f44bc7b91fe2d9996f3f97d0da04",
+      "sourceSha256": "c2eb3f350f27d415db3d069bb27c1d4e8210ae70f1575031fd987bd4b8ab4850"
+    }
+  ]
+}

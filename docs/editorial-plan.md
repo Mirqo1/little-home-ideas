@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Eighty-one guides are published as of December 26, 2026, including the removable drawer liner guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Eighty-two guides are published as of December 27, 2026, including the winter chive harvest guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -218,3 +218,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 25, 2026 (Europe/Bratislava): “Pack Holiday Lights by Where You Use Them” — `/articles/store-holiday-light-strands-by-location/`. Practical-solutions cluster. Location tags, unpacking order, and two original illustrations. Next rotation: renter-friendly or DIY-home.
 
 - December 26, 2026 (Europe/Bratislava): “Cut Removable Drawer Liner With a Paper Template” — `/articles/cut-removable-drawer-liner-paper-template/`. DIY-home cluster. Paper fit test, two-drawer cut plan, and two original illustrations. Next rotation: garden-patio or renter-friendly.
+
+- December 27, 2026 (Europe/Bratislava): “Harvest Potted Chives Through a Low-Light Winter” — `/articles/harvest-potted-chives-in-winter/`. Garden-patio cluster. Window light check, regrowth log, and two original illustrations. Next rotation: renter-friendly or small-spaces.
