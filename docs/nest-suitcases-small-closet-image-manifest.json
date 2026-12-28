@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-28",
+  "assets": [
+    {
+      "path": "/assets/articles/nest-suitcases-small-closet-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 105354,
+      "sha256": "6dade7567df97ac0d457d08233feaa7b6d6b81992c8eefbf19f69062d62c5cca",
+      "sourceSha256": "e0364abcef80b8693a261fa47a9510d4dc195f734d6a90bdef547e78dbe9deb4"
+    },
+    {
+      "path": "/assets/articles/nest-suitcases-small-closet-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 27802,
+      "sha256": "3bceeca7b8fd64e8a88a261c0ce5338b2007752c2a38276d37b5de45cc4a7a36",
+      "sourceSha256": "e0364abcef80b8693a261fa47a9510d4dc195f734d6a90bdef547e78dbe9deb4"
+    },
+    {
+      "path": "/assets/articles/nest-suitcases-small-closet-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 94716,
+      "sha256": "47b1bb9907836e5aadfb06b89ca518f18d6b2e304aeaaf2c041c7723b13198a5",
+      "sourceSha256": "f93e08636789405530fc11c5818185b38410e98104e0a80d1a7aad510615b35e"
+    },
+    {
+      "path": "/assets/social/nest-suitcases-small-closet-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 145078,
+      "sha256": "6ded368614bbbf33f097ab5af1b33737607e852b1f72148eb87f9b4801aace76",
+      "sourceSha256": "e0364abcef80b8693a261fa47a9510d4dc195f734d6a90bdef547e78dbe9deb4"
+    },
+    {
+      "path": "/assets/social/nest-suitcases-small-closet-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 205000,
+      "sha256": "72e76f1e9f6d084e725633dd476b3c1746120c3bb5cc45667560a5dde7c11670",
+      "sourceSha256": "f93e08636789405530fc11c5818185b38410e98104e0a80d1a7aad510615b35e"
+    }
+  ]
+}

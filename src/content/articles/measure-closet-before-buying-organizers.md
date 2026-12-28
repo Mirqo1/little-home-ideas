@@ -82,3 +82,5 @@ A freestanding cabinet may require anchoring for tip-over prevention. The CPSC's
 For more small-space decisions, see [organizing kitchen drawers before buying inserts](/articles/organize-small-kitchen-drawers/) and [planning an entryway without a closet](/articles/small-entryway-without-a-closet/). The same useful question applies in each place: can you reach what you need without first moving something else?
 
 If the closet also stores laundry equipment, [measure a folding drying rack](/articles/measure-folding-laundry-drying-rack/) at the narrowest point along its storage route.
+
+If luggage takes up two spots on your closet floor, try this [suitcase nesting and retrieval check](/articles/nest-suitcases-small-closet/) before buying more storage.
