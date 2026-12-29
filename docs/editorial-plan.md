@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Eighty-three guides are published as of December 28, 2026, including the suitcase nesting guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Eighty-four guides are published as of December 29, 2026, including the shirt button repair guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -222,3 +222,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 27, 2026 (Europe/Bratislava): “Harvest Potted Chives Through a Low-Light Winter” — `/articles/harvest-potted-chives-in-winter/`. Garden-patio cluster. Window light check, regrowth log, and two original illustrations. Next rotation: renter-friendly or small-spaces.
 
 - December 28, 2026 (Europe/Bratislava): “Can You Nest Two Suitcases in a Small Closet?” — `/articles/nest-suitcases-small-closet/`. Small-spaces cluster. Suitcase fit, retrieval worksheet, and two original illustrations. Next rotation: renter-friendly or DIY-home.
+
+- December 29, 2026 (Europe/Bratislava): “How to Sew a Four-Hole Shirt Button Back On” — `/articles/sew-shirt-button-back-on/`. DIY-home cluster. Button placement, stitch matching, and a fit-check table. Next rotation: renter-friendly or garden-patio.

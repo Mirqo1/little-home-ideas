@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-29",
+  "assets": [
+    {
+      "path": "/assets/articles/sew-shirt-button-back-on-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 173646,
+      "sha256": "8d83ea47c63626ec6a9c3f8362e48b5de719a610bc19828cc5457925a0582fc9",
+      "sourceSha256": "26b08278ee53265b4de948368bb54e19cdbb3838b98abe5f1bfdba502b63deb2"
+    },
+    {
+      "path": "/assets/articles/sew-shirt-button-back-on-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 41574,
+      "sha256": "35a6f8318f2301b1f24eeb12907b74ce6bd96b29fb3f3ff8e3fa8775670eaadf",
+      "sourceSha256": "26b08278ee53265b4de948368bb54e19cdbb3838b98abe5f1bfdba502b63deb2"
+    },
+    {
+      "path": "/assets/articles/sew-shirt-button-back-on-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 189786,
+      "sha256": "2c55d40616602b945d4ef40b3705f597f6dbdd1e49d88e6169a031597408d768",
+      "sourceSha256": "e2e36634f2d5b4457ed18113910103e445bd603928603d751c820b38d787c59e"
+    },
+    {
+      "path": "/assets/social/sew-shirt-button-back-on-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 196524,
+      "sha256": "a7d3196e87222ad8dff0b6f63bdae6dbf340c0d8ae1b5ddae08cc8d64c6bba22",
+      "sourceSha256": "26b08278ee53265b4de948368bb54e19cdbb3838b98abe5f1bfdba502b63deb2"
+    },
+    {
+      "path": "/assets/social/sew-shirt-button-back-on-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 306893,
+      "sha256": "156c1989dbaa23367ddaf27e039102b2b2e6ed025d36452186feac44ac820366",
+      "sourceSha256": "e2e36634f2d5b4457ed18113910103e445bd603928603d751c820b38d787c59e"
+    }
+  ]
+}

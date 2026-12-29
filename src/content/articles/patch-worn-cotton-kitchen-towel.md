@@ -44,3 +44,5 @@ Work on a firm, protected ironing surface and lay out a single layer of towel. I
 </figure>
 
 After the next compatible wash and dry cycle, check the edges again. If a corner lifts, check the product's directions before pressing again. If the original weave starts tearing beyond the patch, retire the towel from daily dish duty. For a compact place to hang the towel afterward, see the [small-counter dish-drying guide](/articles/dry-dishes-small-kitchen-counter/).
+
+If the next item in your mending pile is a shirt, use this [four-hole button repair guide](/articles/sew-shirt-button-back-on/) to check the placement and copy the neighboring stitches.
