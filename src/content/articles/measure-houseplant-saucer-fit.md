@@ -46,3 +46,5 @@ Use a pot with a drainage hole and empty excess water from its saucer. The Unive
 </figure>
 
 With the pot dry or empty, try lifting it straight up and out without brushing the window or nearby leaves. If it's easy to carry, water it at the sink and return it after it drains. Check the saucer again for drips. If the pot is heavy or the shelf makes it awkward to lift, find a spot where you can reach and empty the saucer comfortably. If you use a decorative outer pot instead, see the [poinsettia watering guide](/articles/water-poinsettia-without-standing-water/) for a separate check for hidden runoff.
+
+Once the saucer fits, use this [winter pothos watering check](/articles/check-pothos-before-winter-watering/) to decide when to water and empty it.

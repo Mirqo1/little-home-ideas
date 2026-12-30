@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Eighty-four guides are published as of December 29, 2026, including the shirt button repair guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Eighty-five guides are published as of December 30, 2026, including the winter pothos watering guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -224,3 +224,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 28, 2026 (Europe/Bratislava): “Can You Nest Two Suitcases in a Small Closet?” — `/articles/nest-suitcases-small-closet/`. Small-spaces cluster. Suitcase fit, retrieval worksheet, and two original illustrations. Next rotation: renter-friendly or DIY-home.
 
 - December 29, 2026 (Europe/Bratislava): “How to Sew a Four-Hole Shirt Button Back On” — `/articles/sew-shirt-button-back-on/`. DIY-home cluster. Button placement, stitch matching, and a fit-check table. Next rotation: renter-friendly or garden-patio.
+
+- December 30, 2026 (Europe/Bratislava): “Check Your Pothos Before Watering It in Winter” — `/articles/check-pothos-before-winter-watering/`. Garden-patio cluster. Soil and pot weight checks, a sample watering log, and two original illustrations. Next rotation: renter-friendly or practical-solutions.
