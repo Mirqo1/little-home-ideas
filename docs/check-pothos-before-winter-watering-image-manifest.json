@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-30",
+  "assets": [
+    {
+      "path": "/assets/articles/check-pothos-before-winter-watering-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 105674,
+      "sha256": "74329e42ca1cf637108df3caf01349e4dc276f00e3d7204e87ef85c0d57ed75c",
+      "sourceSha256": "d29894a77345551b3d3026d5c3adbc7ae316bdcd83f9218875b04b21bddfab23"
+    },
+    {
+      "path": "/assets/articles/check-pothos-before-winter-watering-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 38724,
+      "sha256": "0cab4d07cf71f73101ec77e74bbae3fe3292b0eaa93273fa4e4cd521bf354073",
+      "sourceSha256": "d29894a77345551b3d3026d5c3adbc7ae316bdcd83f9218875b04b21bddfab23"
+    },
+    {
+      "path": "/assets/articles/check-pothos-before-winter-watering-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 96752,
+      "sha256": "43b3e7dc60abc943f17945dd4e1a7e6f4a5f2bf8fcc77606712ffccb41fa3443",
+      "sourceSha256": "a3aea194481b7d4e5a421fd4933dde6d4941608f5e38ff9e08989f539cfa3c38"
+    },
+    {
+      "path": "/assets/social/check-pothos-before-winter-watering-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 153635,
+      "sha256": "842c5f330b3334afd4b69acd00036b99ecdfecf3a5594c238d5e887022994b08",
+      "sourceSha256": "d29894a77345551b3d3026d5c3adbc7ae316bdcd83f9218875b04b21bddfab23"
+    },
+    {
+      "path": "/assets/social/check-pothos-before-winter-watering-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 207713,
+      "sha256": "161f5e7ca61e02ccfeaefa7f4b865f1a54d53417c18e6d13c410907255cba59d",
+      "sourceSha256": "a3aea194481b7d4e5a421fd4933dde6d4941608f5e38ff9e08989f539cfa3c38"
+    }
+  ]
+}
