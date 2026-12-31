@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2026-12-31",
+  "assets": [
+    {
+      "path": "/assets/articles/dry-front-load-washer-gasket-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 83148,
+      "sha256": "82bbf30d7188e21e4b530ca109436ca8194d9bb439633b43a5cc2fdc7ff4d500",
+      "sourceSha256": "d48652b2574d43fb242cc461bf1501980c8dd91f4703f576728da204efb102a9"
+    },
+    {
+      "path": "/assets/articles/dry-front-load-washer-gasket-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 30104,
+      "sha256": "6a3107e4ab10e59dcf05f0dcafe97bc89c319dbbb0caa56207ef8a15cbf9a1e2",
+      "sourceSha256": "d48652b2574d43fb242cc461bf1501980c8dd91f4703f576728da204efb102a9"
+    },
+    {
+      "path": "/assets/articles/dry-front-load-washer-gasket-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 76376,
+      "sha256": "9cf859b4b202f5afd53e78b4414704e91d366646b67b965eec6895473d5a2a9c",
+      "sourceSha256": "4e2f724fb8d0ce85f700cfc3c5d615fa32e9423e165e0eb4bf6b8e90c9ff0158"
+    },
+    {
+      "path": "/assets/social/dry-front-load-washer-gasket-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 132921,
+      "sha256": "3b1d58491863e2a33067ae70bf2e97d6722c68f299af6a0bf06a04bb2977d535",
+      "sourceSha256": "d48652b2574d43fb242cc461bf1501980c8dd91f4703f576728da204efb102a9"
+    },
+    {
+      "path": "/assets/social/dry-front-load-washer-gasket-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 178145,
+      "sha256": "c4f05612942b1e23010b453889484b8e2f17b9bad8294e9d210a1cd7fcd8c5a2",
+      "sourceSha256": "4e2f724fb8d0ce85f700cfc3c5d615fa32e9423e165e0eb4bf6b8e90c9ff0158"
+    }
+  ]
+}

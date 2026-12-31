@@ -50,3 +50,5 @@ Measure the narrowest point on the way into storage. Include closet trim, a slid
 </figure>
 
 Try the layout with one usual batch before changing the rest of the room. If you have to sidestep the basket or move the rack every time you open a door, adjust the setup while the footprint is easy to change. If you plan to share closet space with other supplies, start with the [closet measuring guide](/articles/measure-closet-before-buying-organizers/).
+
+If your rack shares a nook with a front-load washer, leave room to open the door and [wipe the washer gasket after the last load](/articles/dry-front-load-washer-gasket/).
