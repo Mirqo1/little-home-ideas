@@ -102,3 +102,5 @@ If the door rubs, catches, or moves the rug, stop using that arrangement. Try a 
 If the floor still feels cold with the rug out of the swing, [check where the entry door feels drafty](/articles/check-drafty-rental-entry-door/). A note about the threshold or latch side gives maintenance a specific place to look.
 
 Finally, use the entry as you normally would: arrive, put down your bag, reach for shoes, and open the closet. A good result is an entrance that remains easy to use after the styling is finished. For changes farther into the room, see our [reversible living room updates](/articles/reversible-living-room-updates/).
+
+If winter boots also need a place to drain, [trace a boot tray footprint before buying one](/articles/fit-winter-boot-tray-rental-entry/) so the tray stays outside the door swing.
