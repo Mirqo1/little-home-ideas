@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Eighty-six guides are published as of December 31, 2026, including the washer gasket guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Eighty-seven guides are published as of January 1, 2027, including the winter boot tray guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -228,3 +228,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 30, 2026 (Europe/Bratislava): “Check Your Pothos Before Watering It in Winter” — `/articles/check-pothos-before-winter-watering/`. Garden-patio cluster. Soil and pot weight checks, a sample watering log, and two original illustrations. Next rotation: renter-friendly or practical-solutions.
 
 - December 31, 2026 (Europe/Bratislava): “Dry a Front-Load Washer Gasket After Laundry Day” — `/articles/dry-front-load-washer-gasket/`. Practical-solutions cluster. Door seal care, a worked checklist, and two original illustrations. Next rotation: renter-friendly or small-spaces.
+
+- January 1, 2027 (Europe/Bratislava): “Fit a Winter Boot Tray in a Narrow Rental Entry” — `/articles/fit-winter-boot-tray-rental-entry/`. Renter-friendly cluster. Paper footprint, worked fit table, and two original illustrations. Next rotation: small-spaces or DIY-home.

@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2027-01-01",
+  "assets": [
+    {
+      "path": "/assets/articles/fit-winter-boot-tray-rental-entry-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 90730,
+      "sha256": "178e21f2378f1935659689a9eface8f3cc7b777f45d7cee62c46d6a94be04c86",
+      "sourceSha256": "d2e85a63fc70bd71f40f9691f967d8ad98569bab2bed62ec84387255874b2d57"
+    },
+    {
+      "path": "/assets/articles/fit-winter-boot-tray-rental-entry-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 26322,
+      "sha256": "936c55fec800cfd93122e0fccb0882d297de1b99dd7173cde11c192f22c426e2",
+      "sourceSha256": "d2e85a63fc70bd71f40f9691f967d8ad98569bab2bed62ec84387255874b2d57"
+    },
+    {
+      "path": "/assets/articles/fit-winter-boot-tray-rental-entry-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 160278,
+      "sha256": "03797daa2ec643658002c1664bf0cd630546057fc91ad263f4f7a8245b2644fc",
+      "sourceSha256": "56d581582bba6a4a700edf10f3c3d5eec4dd3fc1b086a320874eb4969d907917"
+    },
+    {
+      "path": "/assets/social/fit-winter-boot-tray-rental-entry-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 131499,
+      "sha256": "efcf92d771e2bf1166587896863ef6435e153c045811cf1d97be39cde45c2872",
+      "sourceSha256": "d2e85a63fc70bd71f40f9691f967d8ad98569bab2bed62ec84387255874b2d57"
+    },
+    {
+      "path": "/assets/social/fit-winter-boot-tray-rental-entry-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 290861,
+      "sha256": "c430a9a6d730b7c310f7b02bee79f76b435791ded0b4caaeea5ca41cebe0f588",
+      "sourceSha256": "56d581582bba6a4a700edf10f3c3d5eec4dd3fc1b086a320874eb4969d907917"
+    }
+  ]
+}
