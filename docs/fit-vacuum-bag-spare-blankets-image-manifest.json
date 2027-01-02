@@ -1,0 +1,46 @@
+{
+  "method": "Built-in ImageGen",
+  "created": "2027-01-02",
+  "assets": [
+    {
+      "path": "/assets/articles/fit-vacuum-bag-spare-blankets-cover.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 115948,
+      "sha256": "20dcda70b27a885dec0355dc84bcac1d99ceb51728a03cce86fcf3d6e91ecb1d",
+      "sourceSha256": "d2be7b9135e406eb8ad569d7b5d6750ec95662344d423799c1d97ec6a252d8aa"
+    },
+    {
+      "path": "/assets/articles/fit-vacuum-bag-spare-blankets-cover-600.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 33552,
+      "sha256": "d61faf6fb05b4bdc39c05ae475ac2ac4025b5d8725850e2bbe6d79dbe9874765",
+      "sourceSha256": "d2be7b9135e406eb8ad569d7b5d6750ec95662344d423799c1d97ec6a252d8aa"
+    },
+    {
+      "path": "/assets/articles/fit-vacuum-bag-spare-blankets-detail.webp",
+      "width": 800,
+      "height": 1200,
+      "bytes": 123070,
+      "sha256": "6c9e18e7fc2211558f4ebc4b548585afdece3aa4b1e8df325f6a22d365d5ff45",
+      "sourceSha256": "8bba43cc85aced96cd6f46f66a199197b6026a70ba7be168e4d7265cae86c735"
+    },
+    {
+      "path": "/assets/social/fit-vacuum-bag-spare-blankets-facebook.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 154189,
+      "sha256": "bd7eb3d6668730827e739097590898f616207834f475e80bb13ca18ac2ab6fb2",
+      "sourceSha256": "d2be7b9135e406eb8ad569d7b5d6750ec95662344d423799c1d97ec6a252d8aa"
+    },
+    {
+      "path": "/assets/social/fit-vacuum-bag-spare-blankets-pinterest.jpg",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 227294,
+      "sha256": "4052a39ea12555c6dce7aaeec1dd901cd17c34d9b8145e6038b8417affb0f2bd",
+      "sourceSha256": "8bba43cc85aced96cd6f46f66a199197b6026a70ba7be168e4d7265cae86c735"
+    }
+  ]
+}

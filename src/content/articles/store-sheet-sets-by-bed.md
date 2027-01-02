@@ -87,3 +87,5 @@ When the laundry is ready, rebuild the bed's bundle and return it to the marked 
 Keep decorative textiles separate from this everyday supply. For covers that belong to existing cushions, our [throw pillow cover guide](/articles/refresh-throw-pillow-covers-existing-inserts/) uses a separate size-and-care record. The sheet shelf has a narrower job: make the next bed change easy to identify and easy to put away.
 
 If spare sets will live under the bed, check that the packed case can clear the frame and slide far enough out to open. [Under-bed storage measurement guide](/articles/measure-under-bed-storage/)
+
+If spare blankets share the closet, [measure a sealed blanket bag before assigning it a shelf](/articles/fit-vacuum-bag-spare-blankets/) so the sheet sets stay easy to reach.
