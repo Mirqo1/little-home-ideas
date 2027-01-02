@@ -16,7 +16,7 @@ Competitors are observations, not factual sources for our guides. Differentiate 
 
 ## Cluster map and 30-topic backlog
 
-Eighty-seven guides are published as of January 1, 2027, including the winter boot tray guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
+Eighty-eight guides are published as of January 2, 2027, including the blanket storage guide. “Draft prepared” means a complete unpublished article is available in the content collection; it is not a scheduled release. Other topics remain research briefs. See `next-content-batch-2026-10-15.md` for the next batch and source review.
 
 | # | Cluster | Working title / target question | Intent and original value | Status |
 |---|---|---|---|---|
@@ -230,3 +230,5 @@ Use original full-frame portrait imagery for Pinterest, with the title and desti
 - December 31, 2026 (Europe/Bratislava): “Dry a Front-Load Washer Gasket After Laundry Day” — `/articles/dry-front-load-washer-gasket/`. Practical-solutions cluster. Door seal care, a worked checklist, and two original illustrations. Next rotation: renter-friendly or small-spaces.
 
 - January 1, 2027 (Europe/Bratislava): “Fit a Winter Boot Tray in a Narrow Rental Entry” — `/articles/fit-winter-boot-tray-rental-entry/`. Renter-friendly cluster. Paper footprint, worked fit table, and two original illustrations. Next rotation: small-spaces or DIY-home.
+
+- January 2, 2027 (Europe/Bratislava): “Fit One Vacuum Bag of Spare Blankets on a Short Shelf” — `/articles/fit-vacuum-bag-spare-blankets/`. Small-spaces cluster. Shelf and retrieval measurements, worked example, and two original illustrations. Next rotation: DIY-home or garden-patio.
